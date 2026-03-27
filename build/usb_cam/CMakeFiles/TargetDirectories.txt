@@ -1,0 +1,12 @@
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/install/strip.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/install/local.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/install.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/list_install_components.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/rebuild_cache.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/edit_cache.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/test.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/usb_cam_node.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/usb_cam.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/usb_cam_uninstall.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/usb_cam_node_exe.dir
+/home/smz/桌面/robot/build/usb_cam/CMakeFiles/uninstall.dir

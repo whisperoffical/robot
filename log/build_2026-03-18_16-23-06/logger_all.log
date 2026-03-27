@@ -1,0 +1,596 @@
+[0.165s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'wheeltec_robot_gazebo']
+[0.165s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f4cffb6cbe0>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=['wheeltec_robot_gazebo'], packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=16, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f4cffb6cbe0>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f4cffb1c6a0>)
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.291s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/smz/桌面/robot'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extensions ['ignore', 'ignore_ament_install']
+[0.304s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extension 'ignore'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extension 'ignore_ament_install'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extensions ['colcon_pkg']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extension 'colcon_pkg'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extensions ['colcon_meta']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extension 'colcon_meta'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extensions ['ros']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extension 'ros'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extensions ['cmake', 'python']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extension 'cmake'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extension 'python'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extensions ['python_setup_py']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218) by extension 'python_setup_py'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extension 'ignore'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extension 'ignore_ament_install'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extensions ['colcon_pkg']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extension 'colcon_pkg'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extensions ['colcon_meta']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extension 'colcon_meta'
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extensions ['ros']
+[0.305s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ackermann_msgs-ros2) by extension 'ros'
+[0.307s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/ackermann_msgs-ros2' with type 'ros.ament_cmake' and name 'ackermann_msgs'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extensions ['ignore', 'ignore_ament_install']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extension 'ignore'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extension 'ignore_ament_install'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extensions ['colcon_pkg']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extension 'colcon_pkg'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extensions ['colcon_meta']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extension 'colcon_meta'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extensions ['ros']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extension 'ros'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extensions ['cmake', 'python']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extension 'cmake'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extension 'python'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extensions ['python_setup_py']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config) by extension 'python_setup_py'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extensions ['ignore', 'ignore_ament_install']
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extension 'ignore'
+[0.308s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extension 'ignore_ament_install'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extensions ['colcon_pkg']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extension 'colcon_pkg'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extensions ['colcon_meta']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extension 'colcon_meta'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extensions ['ros']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extension 'ros'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extensions ['cmake', 'python']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extension 'cmake'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extension 'python'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extensions ['python_setup_py']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/config/Rdkultra) by extension 'python_setup_py'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extension 'ignore'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extension 'ignore_ament_install'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extensions ['colcon_pkg']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extension 'colcon_pkg'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extensions ['colcon_meta']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extension 'colcon_meta'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extensions ['ros']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extension 'ros'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extensions ['cmake', 'python']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extension 'cmake'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extension 'python'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extensions ['python_setup_py']
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera) by extension 'python_setup_py'
+[0.309s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extension 'ignore'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extension 'ignore_ament_install'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extensions ['colcon_pkg']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extension 'colcon_pkg'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extensions ['colcon_meta']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extension 'colcon_meta'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extensions ['ros']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera) by extension 'ros'
+[0.311s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera' with type 'ros.ament_cmake' and name 'astra_camera'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extension 'ignore'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extension 'ignore_ament_install'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extensions ['colcon_pkg']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extension 'colcon_pkg'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extensions ['colcon_meta']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extension 'colcon_meta'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extensions ['ros']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs) by extension 'ros'
+[0.312s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs' with type 'ros.ament_cmake' and name 'astra_camera_msgs'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extension 'ignore'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extension 'ignore_ament_install'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extensions ['colcon_pkg']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extension 'colcon_pkg'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extensions ['colcon_meta']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extension 'colcon_meta'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extensions ['ros']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/serial_ros2) by extension 'ros'
+[0.313s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/serial_ros2' with type 'ros.ament_cmake' and name 'serial'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/simple_follower_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/simple_follower_ros2) by extension 'ignore'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/simple_follower_ros2) ignored
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extension 'ignore'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extension 'ignore_ament_install'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extensions ['colcon_pkg']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extension 'colcon_pkg'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extensions ['colcon_meta']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extension 'colcon_meta'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extensions ['ros']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot) by extension 'ros'
+[0.315s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot' with type 'ros.ament_cmake' and name 'turn_on_wheeltec_robot'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extension 'ignore'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extension 'ignore_ament_install'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extensions ['colcon_pkg']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extension 'colcon_pkg'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extensions ['colcon_meta']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extension 'colcon_meta'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extensions ['ros']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/usb_cam-ros2) by extension 'ros'
+[0.317s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/usb_cam-ros2' with type 'ros.ament_cmake' and name 'usb_cam'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extensions ['ignore', 'ignore_ament_install']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extension 'ignore'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extension 'ignore_ament_install'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extensions ['colcon_pkg']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extension 'colcon_pkg'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extensions ['colcon_meta']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extension 'colcon_meta'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extensions ['ros']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_joy) by extension 'ros'
+[0.319s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_joy' with type 'ros.ament_cmake' and name 'wheeltec_joy'
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extension 'ignore'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extension 'ignore_ament_install'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extensions ['colcon_pkg']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extension 'colcon_pkg'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extensions ['colcon_meta']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extension 'colcon_meta'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extensions ['ros']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extension 'ros'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extensions ['cmake', 'python']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extension 'cmake'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extension 'python'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extensions ['python_setup_py']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2) by extension 'python_setup_py'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extensions ['ignore', 'ignore_ament_install']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extension 'ignore'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extension 'ignore_ament_install'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extensions ['colcon_pkg']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extension 'colcon_pkg'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extensions ['colcon_meta']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extension 'colcon_meta'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extensions ['ros']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extension 'ros'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extensions ['cmake', 'python']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extension 'cmake'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extension 'python'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extensions ['python_setup_py']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar) by extension 'python_setup_py'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extensions ['ignore', 'ignore_ament_install']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extension 'ignore'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extension 'ignore_ament_install'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extensions ['colcon_pkg']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extension 'colcon_pkg'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extensions ['colcon_meta']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extension 'colcon_meta'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extensions ['ros']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619) by extension 'ros'
+[0.323s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619' with type 'ros.ament_cmake' and name 'ldlidar_stl_ros2'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extensions ['ignore', 'ignore_ament_install']
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extension 'ignore'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extension 'ignore_ament_install'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extensions ['colcon_pkg']
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extension 'colcon_pkg'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extensions ['colcon_meta']
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extension 'colcon_meta'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extensions ['ros']
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14) by extension 'ros'
+[0.323s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14' with type 'ros.ament_cmake' and name 'ldlidar_sl_ros2'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extensions ['ignore', 'ignore_ament_install']
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extension 'ignore'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extension 'ignore_ament_install'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extensions ['colcon_pkg']
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extension 'colcon_pkg'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extensions ['colcon_meta']
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extension 'colcon_meta'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extensions ['ros']
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extension 'ros'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extensions ['cmake', 'python']
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extension 'cmake'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extension 'python'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extensions ['python_setup_py']
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar) by extension 'python_setup_py'
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.324s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extension 'ignore'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extension 'ignore_ament_install'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extensions ['colcon_pkg']
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extension 'colcon_pkg'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extensions ['colcon_meta']
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extension 'colcon_meta'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extensions ['ros']
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver) by extension 'ros'
+[0.326s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver' with type 'ros.ament_cmake' and name 'lslidar_driver'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extension 'ignore'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extension 'ignore_ament_install'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extensions ['colcon_pkg']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extension 'colcon_pkg'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extensions ['colcon_meta']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extension 'colcon_meta'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extensions ['ros']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs) by extension 'ros'
+[0.327s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs' with type 'ros.ament_cmake' and name 'lslidar_msgs'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extension 'ignore'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extension 'ignore_ament_install'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extensions ['colcon_pkg']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extension 'colcon_pkg'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extensions ['colcon_meta']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extension 'colcon_meta'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extensions ['ros']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo) by extension 'ros'
+[0.328s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo' with type 'ros.ament_cmake' and name 'wheeltec_robot_gazebo'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extensions ['ignore', 'ignore_ament_install']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extension 'ignore'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extension 'ignore_ament_install'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extensions ['colcon_pkg']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extension 'colcon_pkg'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extensions ['colcon_meta']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extension 'colcon_meta'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extensions ['ros']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard) by extension 'ros'
+[0.330s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard' with type 'ros.ament_python' and name 'wheeltec_robot_keyboard'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extensions ['ignore', 'ignore_ament_install']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extension 'ignore'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extension 'ignore_ament_install'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extensions ['colcon_pkg']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extension 'colcon_pkg'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extensions ['colcon_meta']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extension 'colcon_meta'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extensions ['ros']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_msg) by extension 'ros'
+[0.330s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_msg' with type 'ros.ament_cmake' and name 'wheeltec_robot_msg'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extensions ['ignore', 'ignore_ament_install']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extension 'ignore'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extension 'ignore_ament_install'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extensions ['colcon_pkg']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extension 'colcon_pkg'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extensions ['colcon_meta']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extension 'colcon_meta'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extensions ['ros']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_nav2) by extension 'ros'
+[0.331s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_nav2' with type 'ros.ament_cmake' and name 'wheeltec_nav2'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extensions ['ignore', 'ignore_ament_install']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extension 'ignore'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extension 'ignore_ament_install'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extensions ['colcon_pkg']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extension 'colcon_pkg'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extensions ['colcon_meta']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extension 'colcon_meta'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extensions ['ros']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2) by extension 'ros'
+[0.334s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2' with type 'ros.ament_cmake' and name 'wheeltec_robot_rrt'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extensions ['ignore', 'ignore_ament_install']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extension 'ignore'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extension 'ignore_ament_install'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extensions ['colcon_pkg']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extension 'colcon_pkg'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extensions ['colcon_meta']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extension 'colcon_meta'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extensions ['ros']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_rtab) by extension 'ros'
+[0.335s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_rtab' with type 'ros.ament_cmake' and name 'wheeltec_robot_rtab'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extension 'ros'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extensions ['cmake', 'python']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extension 'cmake'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extension 'python'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extensions ['python_setup_py']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam) by extension 'python_setup_py'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping) by extension 'ros'
+[0.337s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping' with type 'ros.ament_cmake' and name 'openslam_gmapping'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extension 'ignore_ament_install'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extensions ['colcon_pkg']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extension 'colcon_pkg'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extensions ['colcon_meta']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extension 'colcon_meta'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extensions ['ros']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping) by extension 'ros'
+[0.338s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping' with type 'ros.ament_cmake' and name 'slam_gmapping'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extensions ['ignore', 'ignore_ament_install']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extension 'ignore'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extension 'ignore_ament_install'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extensions ['colcon_pkg']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extension 'colcon_pkg'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extensions ['colcon_meta']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extension 'colcon_meta'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extensions ['ros']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer) by extension 'ros'
+[0.339s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer' with type 'ros.ament_cmake' and name 'wheeltec_cartographer'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extensions ['ignore', 'ignore_ament_install']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extension 'ignore'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extension 'ignore_ament_install'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extensions ['colcon_pkg']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extension 'colcon_pkg'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extensions ['colcon_meta']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extension 'colcon_meta'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extensions ['ros']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox) by extension 'ros'
+[0.340s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox' with type 'ros.ament_cmake' and name 'wheeltec_slam_toolbox'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extensions ['ignore', 'ignore_ament_install']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extension 'ignore'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extension 'ignore_ament_install'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extensions ['colcon_pkg']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extension 'colcon_pkg'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extensions ['colcon_meta']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extension 'colcon_meta'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extensions ['ros']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_robot_urdf) by extension 'ros'
+[0.341s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_robot_urdf' with type 'ros.ament_cmake' and name 'wheeltec_robot_urdf'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extensions ['ignore', 'ignore_ament_install']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extension 'ignore'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extension 'ignore_ament_install'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extensions ['colcon_pkg']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extension 'colcon_pkg'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extensions ['colcon_meta']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extension 'colcon_meta'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extensions ['ros']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_rrt_msg) by extension 'ros'
+[0.342s] DEBUG:colcon.colcon_core.package_identification:Package 'R550ForX3-src(foxy)20231218/wheeltec_rrt_msg' with type 'ros.ament_cmake' and name 'wheeltec_rrt_msg'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_web_video) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_web_video) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(R550ForX3-src(foxy)20231218/wheeltec_web_video) ignored
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extension 'ignore'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extension 'ignore_ament_install'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extensions ['colcon_pkg']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extension 'colcon_pkg'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extensions ['colcon_meta']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extension 'colcon_meta'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extensions ['ros']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extension 'ros'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extensions ['cmake', 'python']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extension 'cmake'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extension 'python'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extensions ['python_setup_py']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot) by extension 'python_setup_py'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extensions ['ignore', 'ignore_ament_install']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extension 'ignore'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extension 'ignore_ament_install'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extensions ['colcon_pkg']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extension 'colcon_pkg'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extensions ['colcon_meta']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extension 'colcon_meta'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extensions ['ros']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extension 'ros'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extensions ['cmake', 'python']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extension 'cmake'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extension 'python'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extensions ['python_setup_py']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/config) by extension 'python_setup_py'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extension 'ignore'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extension 'ignore_ament_install'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extensions ['colcon_pkg']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extension 'colcon_pkg'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extensions ['colcon_meta']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extension 'colcon_meta'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extensions ['ros']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extension 'ros'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extensions ['cmake', 'python']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extension 'cmake'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extension 'python'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extensions ['python_setup_py']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/docs) by extension 'python_setup_py'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extension 'ignore'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extension 'ignore_ament_install'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extensions ['colcon_pkg']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extension 'colcon_pkg'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extensions ['colcon_meta']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extension 'colcon_meta'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extensions ['ros']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extension 'ros'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extensions ['cmake', 'python']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extension 'cmake'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extension 'python'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extensions ['python_setup_py']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/interfaces) by extension 'python_setup_py'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extension 'ignore'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extension 'ignore_ament_install'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extensions ['colcon_pkg']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extension 'colcon_pkg'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extensions ['colcon_meta']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extension 'colcon_meta'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extensions ['ros']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extension 'ros'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extensions ['cmake', 'python']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extension 'cmake'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extension 'python'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extensions ['python_setup_py']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/launch) by extension 'python_setup_py'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extensions ['ignore', 'ignore_ament_install']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extension 'ignore'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extension 'ignore_ament_install'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extensions ['colcon_pkg']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extension 'colcon_pkg'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extensions ['colcon_meta']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extension 'colcon_meta'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extensions ['ros']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extension 'ros'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extensions ['cmake', 'python']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extension 'cmake'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extension 'python'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extensions ['python_setup_py']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(malt_robot/src) by extension 'python_setup_py'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extension 'ignore'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extension 'ignore_ament_install'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extensions ['colcon_pkg']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extension 'colcon_pkg'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extensions ['colcon_meta']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extension 'colcon_meta'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extensions ['ros']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/embodied_robot_simulation) by extension 'ros'
+[0.347s] DEBUG:colcon.colcon_core.package_identification:Package 'src/embodied_robot_simulation' with type 'ros.ament_cmake' and name 'embodied_robot_simulation'
+[0.347s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.347s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.347s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.347s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.347s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ackermann_msgs' in 'R550ForX3-src(foxy)20231218/ackermann_msgs-ros2'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'astra_camera_msgs' in 'R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'embodied_robot_simulation' in 'src/embodied_robot_simulation'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ldlidar_sl_ros2' in 'R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ldlidar_stl_ros2' in 'R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar0619'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'lslidar_msgs' in 'R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openslam_gmapping' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'serial' in 'R550ForX3-src(foxy)20231218/serial_ros2'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'usb_cam' in 'R550ForX3-src(foxy)20231218/usb_cam-ros2'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_cartographer' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_joy' in 'R550ForX3-src(foxy)20231218/wheeltec_joy'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_nav2' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_nav2'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_robot_keyboard' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_robot_msg' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_msg'
+[0.373s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_robot_rtab' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_rtab'
+[0.374s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_robot_urdf' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_urdf'
+[0.374s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_rrt_msg' in 'R550ForX3-src(foxy)20231218/wheeltec_rrt_msg'
+[0.374s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_slam_toolbox' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox'
+[0.374s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'astra_camera' in 'R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera'
+[0.374s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'lslidar_driver' in 'R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_driver'
+[0.374s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'slam_gmapping' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping'
+[0.374s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'turn_on_wheeltec_robot' in 'R550ForX3-src(foxy)20231218/turn_on_wheeltec_robot'
+[0.374s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'wheeltec_robot_rrt' in 'R550ForX3-src(foxy)20231218/wheeltec_robot_rrt2'
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.376s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/smz/桌面/robot/install
+[0.377s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 296 installed packages in /opt/ros/foxy
+[0.378s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.427s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.427s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.427s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.427s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.427s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.427s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.427s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.427s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.428s] Level 5:colcon.colcon_core.verb:set package 'wheeltec_robot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.428s] DEBUG:colcon.colcon_core.verb:Building package 'wheeltec_robot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/smz/桌面/robot/build/wheeltec_robot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/smz/桌面/robot/install/wheeltec_robot_gazebo', 'merge_install': False, 'path': '/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.428s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.429s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.429s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo' with build type 'ament_cmake'
+[0.429s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo'
+[0.433s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.434s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.434s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.454s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo': CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_robot_gazebo -- -j16 -l16
+[0.512s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_robot_gazebo -- -j16 -l16
+[0.541s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo': CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_robot_gazebo
+[0.552s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wheeltec_robot_gazebo)
+[0.556s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo' for CMake module files
+[0.557s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo' for CMake config files
+[0.558s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_robot_gazebo
+[0.558s] Level 1:colcon.colcon_core.shell:create_environment_hook('wheeltec_robot_gazebo', 'cmake_prefix_path')
+[0.558s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/hook/cmake_prefix_path.ps1'
+[0.559s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/hook/cmake_prefix_path.dsv'
+[0.559s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/hook/cmake_prefix_path.sh'
+[0.560s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib'
+[0.560s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/bin'
+[0.560s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/pkgconfig/wheeltec_robot_gazebo.pc'
+[0.560s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/python3.8/site-packages'
+[0.561s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/bin'
+[0.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.ps1'
+[0.562s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.dsv'
+[0.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.sh'
+[0.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.bash'
+[0.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.zsh'
+[0.565s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/colcon-core/packages/wheeltec_robot_gazebo)
+[0.566s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wheeltec_robot_gazebo)
+[0.566s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo' for CMake module files
+[0.567s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo' for CMake config files
+[0.568s] Level 1:colcon.colcon_core.shell:create_environment_hook('wheeltec_robot_gazebo', 'cmake_prefix_path')
+[0.568s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/hook/cmake_prefix_path.ps1'
+[0.569s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/hook/cmake_prefix_path.dsv'
+[0.569s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/hook/cmake_prefix_path.sh'
+[0.569s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib'
+[0.570s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/bin'
+[0.570s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/pkgconfig/wheeltec_robot_gazebo.pc'
+[0.570s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/python3.8/site-packages'
+[0.570s] Level 1:colcon.colcon_core.environment:checking '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/bin'
+[0.570s] INFO:colcon.colcon_core.shell:Creating package script '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.ps1'
+[0.571s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.dsv'
+[0.571s] INFO:colcon.colcon_core.shell:Creating package script '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.sh'
+[0.571s] INFO:colcon.colcon_core.shell:Creating package script '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.bash'
+[0.572s] INFO:colcon.colcon_core.shell:Creating package script '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.zsh'
+[0.572s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/colcon-core/packages/wheeltec_robot_gazebo)
+[0.572s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.573s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.573s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.573s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.585s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.585s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.585s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.607s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.608s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/smz/桌面/robot/install/local_setup.ps1'
+[0.609s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/smz/桌面/robot/install/_local_setup_util_ps1.py'
+[0.610s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/smz/桌面/robot/install/setup.ps1'
+[0.612s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/smz/桌面/robot/install/local_setup.sh'
+[0.612s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/smz/桌面/robot/install/_local_setup_util_sh.py'
+[0.613s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/smz/桌面/robot/install/setup.sh'
+[0.614s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/smz/桌面/robot/install/local_setup.bash'
+[0.614s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/smz/桌面/robot/install/setup.bash'
+[0.615s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/smz/桌面/robot/install/local_setup.zsh'
+[0.615s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/smz/桌面/robot/install/setup.zsh'

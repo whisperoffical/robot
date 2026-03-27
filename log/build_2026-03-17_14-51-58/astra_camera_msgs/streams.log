@@ -1,0 +1,92 @@
+[0.162s] Invoking command in '/home/smz/桌面/robot/build/astra_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/ros2_astra_camera/astra_camera_msgs -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/astra_camera_msgs
+[0.332s] -- The C compiler identification is GNU 9.4.0
+[0.517s] -- The CXX compiler identification is GNU 9.4.0
+[0.525s] -- Check for working C compiler: /usr/bin/cc
+[0.683s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.683s] -- Detecting C compiler ABI info
+[0.826s] -- Detecting C compiler ABI info - done
+[0.840s] -- Detecting C compile features
+[0.841s] -- Detecting C compile features - done
+[0.845s] -- Check for working CXX compiler: /usr/bin/c++
+[1.022s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.024s] -- Detecting CXX compiler ABI info
+[1.220s] -- Detecting CXX compiler ABI info - done
+[1.234s] -- Detecting CXX compile features
+[1.235s] -- Detecting CXX compile features - done
+[1.238s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.281s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.281s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.630s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[1.637s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.648s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.839s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.887s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.004s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.043s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[2.354s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[2.660s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.661s]   list index: 1 out of range (-1, 0)
+[2.661s] Call Stack (most recent call first):
+[2.661s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.661s] 
+[2.661s] 
+[2.661s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.661s]   list index: 1 out of range (-1, 0)
+[2.662s] Call Stack (most recent call first):
+[2.662s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.662s] 
+[2.662s] 
+[2.662s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.662s]   list index: 1 out of range (-1, 0)
+[2.662s] Call Stack (most recent call first):
+[2.662s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.662s] 
+[2.662s] 
+[2.662s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.662s]   list index: 1 out of range (-1, 0)
+[2.663s] Call Stack (most recent call first):
+[2.663s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.663s] 
+[2.663s] 
+[2.663s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.663s]   list index: 1 out of range (-1, 0)
+[2.663s] Call Stack (most recent call first):
+[2.663s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.663s] 
+[2.663s] 
+[2.663s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.664s]   list index: 1 out of range (-1, 0)
+[2.664s] Call Stack (most recent call first):
+[2.664s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.664s] 
+[2.664s] 
+[2.664s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.664s]   list index: 1 out of range (-1, 0)
+[2.664s] Call Stack (most recent call first):
+[2.664s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.664s] 
+[2.664s] 
+[2.664s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.665s]   list index: 1 out of range (-1, 0)
+[2.665s] Call Stack (most recent call first):
+[2.665s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.665s] 
+[2.665s] 
+[2.665s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.665s]   list index: 1 out of range (-1, 0)
+[2.665s] Call Stack (most recent call first):
+[2.665s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.665s] 
+[2.665s] 
+[2.737s] CMake Error at /opt/ros/foxy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake:67 (message):
+[2.737s]   Target dependency
+[2.737s]   '/robot/build/astra_camera_msgs/rosidl_adapter/astra_camera_msgs/msg/DeviceInfo.idl'
+[2.737s]   does not exist
+[2.738s] Call Stack (most recent call first):
+[2.738s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.738s]   /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.738s]   CMakeLists.txt:17 (rosidl_generate_interfaces)
+[2.738s] 
+[2.738s] 
+[2.740s] -- Configuring incomplete, errors occurred!
+[2.741s] See also "/home/smz/桌面/robot/build/astra_camera_msgs/CMakeFiles/CMakeOutput.log".

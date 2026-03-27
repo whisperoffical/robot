@@ -1,0 +1,1 @@
+Invoking command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_slam_toolbox -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_slam_toolbox

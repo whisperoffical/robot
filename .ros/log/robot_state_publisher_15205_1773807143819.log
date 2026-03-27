@@ -1,0 +1,8 @@
+[INFO] [1773807143.838368246] [robot_state_publisher]: got segment base_footprint
+[INFO] [1773807143.838474474] [robot_state_publisher]: got segment base_link
+[INFO] [1773807143.838488373] [robot_state_publisher]: got segment left_front_link
+[INFO] [1773807143.838498919] [robot_state_publisher]: got segment left_wheel_link
+[INFO] [1773807143.838511211] [robot_state_publisher]: got segment lidar_link
+[INFO] [1773807143.838521826] [robot_state_publisher]: got segment right_front_link
+[INFO] [1773807143.838532791] [robot_state_publisher]: got segment right_wheel_link
+[INFO] [1773807155.294722287] [rclcpp]: signal_handler(signal_value=2)

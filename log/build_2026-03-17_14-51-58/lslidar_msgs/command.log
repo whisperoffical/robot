@@ -1,0 +1,1 @@
+Invoking command in '/home/smz/桌面/robot/build/lslidar_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/lslidar_msgs

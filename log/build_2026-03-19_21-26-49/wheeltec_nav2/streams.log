@@ -1,0 +1,50 @@
+[0.024s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_nav2 -- -j16 -l16
+[0.100s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_nav2 -- -j16 -l16
+[0.128s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_nav2
+[0.140s] -- Install configuration: ""
+[0.141s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch
+[0.141s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/__pycache__
+[0.141s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/__pycache__/wheeltec_nav2.launch.cpython-38.pyc
+[0.141s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/__pycache__/bringup_launch.cpython-38.pyc
+[0.141s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/navigation_launch.py
+[0.142s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/bringup_nomap_launch.py
+[0.142s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/bringup_launch.py
+[0.142s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/rviz_view_launch.py
+[0.142s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/save_map.launch.py
+[0.143s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/localization_launch.py
+[0.144s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/wheeltec_nav2.launch.py
+[0.145s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/map
+[0.145s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/map/WHEELTEC.pgm
+[0.145s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/map/WHEELTEC.yaml
+[0.146s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param
+[0.147s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_and_round_robin_recovery.xml
+[0.147s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_distance.xml
+[0.148s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/follow_point.xml
+[0.148s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_speed.xml
+[0.149s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/bt_nav2.xml
+[0.150s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/nav2_params.yaml
+[0.150s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params.yaml
+[0.151s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_time.xml
+[0.151s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_rtab_params.yaml
+[0.151s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_and_recovery.xml
+[0.151s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/rrt_navigate_w_replanning_time.xml
+[0.152s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/rviz
+[0.153s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/rviz/nav2_namespaced_view.rviz
+[0.154s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/rviz/nav2.rviz
+[0.154s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/rviz/nav2_default_view.rviz
+[0.154s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/ament_index/resource_index/package_run_dependencies/wheeltec_nav2
+[0.154s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/ament_index/resource_index/parent_prefix_path/wheeltec_nav2
+[0.154s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/environment/ament_prefix_path.sh
+[0.154s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/environment/ament_prefix_path.dsv
+[0.155s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/environment/path.sh
+[0.155s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/environment/path.dsv
+[0.155s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.bash
+[0.155s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.sh
+[0.155s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.zsh
+[0.155s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.dsv
+[0.156s] -- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/package.dsv
+[0.156s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/ament_index/resource_index/packages/wheeltec_nav2
+[0.156s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/cmake/wheeltec_nav2Config.cmake
+[0.156s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/cmake/wheeltec_nav2Config-version.cmake
+[0.156s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/package.xml
+[0.156s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_nav2

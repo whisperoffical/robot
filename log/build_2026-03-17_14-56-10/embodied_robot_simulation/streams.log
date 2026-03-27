@@ -1,0 +1,24 @@
+[0.158s] Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+[1.075s] Invoked command in '/home/smz/桌面/robot/build/embodied_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+[1.082s] Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/embodied_robot_simulation
+[1.421s] -- Install configuration: ""
+[1.421s] -- Execute custom install script
+[1.421s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/launch/simulation.launch.py
+[1.421s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/launch/simulation.launch.py
+[1.421s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/models/robot.urdf
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/lib/embodied_robot_simulation/robot_controller.py
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/package_run_dependencies/embodied_robot_simulation
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/parent_prefix_path/embodied_robot_simulation
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/ament_prefix_path.sh
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/ament_prefix_path.dsv
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/path.sh
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/path.dsv
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.bash
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.sh
+[1.422s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.zsh
+[1.423s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.dsv
+[1.423s] -- Symlinking: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/package.dsv
+[1.423s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/packages/embodied_robot_simulation
+[1.423s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/cmake/embodied_robot_simulationConfig.cmake
+[1.423s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/cmake/embodied_robot_simulationConfig-version.cmake
+[1.423s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/package.xml

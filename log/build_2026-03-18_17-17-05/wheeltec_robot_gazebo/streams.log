@@ -1,0 +1,38 @@
+[30.038s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_robot_gazebo -- -j16 -l16
+[30.100s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_robot_gazebo -- -j16 -l16
+[30.123s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_robot_gazebo
+[30.138s] -- Install configuration: ""
+[30.139s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch
+[30.139s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/__pycache__
+[30.140s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/__pycache__/malt_task_workflow.launch.cpython-38.pyc
+[30.140s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/__pycache__/nav2_slam_sim.launch.cpython-38.pyc
+[30.140s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/__pycache__/malt_gazebo_bringup.launch.cpython-38.pyc
+[30.140s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/malt_gazebo_bringup.launch.py
+[30.140s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/malt_task_workflow.launch.py
+[30.140s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/nav2_slam_sim.launch.py
+[30.142s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/worlds
+[30.143s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/worlds/malt_brewery.world
+[30.143s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf
+[30.143s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_mec_moveit_six_gazebo.urdf
+[30.144s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_mec_moveit_six.urdf
+[30.145s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_mec_moveit_six_gazebo_light.urdf
+[30.145s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_4wd_gazebo.urdf.xacro
+[30.145s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_4wd_gazebo.urdf
+[30.146s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/filter_system_mock.py
+[30.146s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/malt_task_state_machine.py
+[30.146s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/package_run_dependencies/wheeltec_robot_gazebo
+[30.146s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/parent_prefix_path/wheeltec_robot_gazebo
+[30.147s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/ament_prefix_path.sh
+[30.147s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/ament_prefix_path.dsv
+[30.148s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/path.sh
+[30.149s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/path.dsv
+[30.149s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.bash
+[30.149s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.sh
+[30.150s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.zsh
+[30.151s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.dsv
+[30.152s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.dsv
+[30.152s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/packages/wheeltec_robot_gazebo
+[30.152s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/cmake/wheeltec_robot_gazeboConfig.cmake
+[30.152s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/cmake/wheeltec_robot_gazeboConfig-version.cmake
+[30.152s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.xml
+[30.152s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_robot_gazebo

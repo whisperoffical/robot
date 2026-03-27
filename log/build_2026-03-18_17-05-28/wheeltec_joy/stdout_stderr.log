@@ -1,0 +1,22 @@
+[100%] Built target wheeltec_joy
+-- Install configuration: ""
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/lib/wheeltec_joy/wheeltec_joy
+-- Set runtime path of "/home/smz/桌面/robot/install/wheeltec_joy/lib/wheeltec_joy/wheeltec_joy" to ""
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/launch
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/launch/only_joy.launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/launch/wheeltec_joy.launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/ament_index/resource_index/package_run_dependencies/wheeltec_joy
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/ament_index/resource_index/parent_prefix_path/wheeltec_joy
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/environment/ament_prefix_path.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/environment/ament_prefix_path.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/environment/path.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/environment/path.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/local_setup.bash
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/local_setup.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/local_setup.zsh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/local_setup.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/package.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/ament_index/resource_index/packages/wheeltec_joy
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/cmake/wheeltec_joyConfig.cmake
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/cmake/wheeltec_joyConfig-version.cmake
+-- Installing: /home/smz/桌面/robot/install/wheeltec_joy/share/wheeltec_joy/package.xml

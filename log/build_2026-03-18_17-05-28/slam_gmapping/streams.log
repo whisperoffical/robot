@@ -1,0 +1,58 @@
+[0.064s] Invoking command in '/home/smz/桌面/robot/build/slam_gmapping': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/openslam_gmapping:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/openslam_gmapping:/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy LD_LIBRARY_PATH=/home/smz/桌面/robot/install/openslam_gmapping/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_slam/slam_gmapping -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/slam_gmapping
+[0.224s] -- The C compiler identification is GNU 9.4.0
+[0.347s] -- The CXX compiler identification is GNU 9.4.0
+[0.354s] -- Check for working C compiler: /usr/bin/cc
+[0.448s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.450s] -- Detecting C compiler ABI info
+[0.564s] -- Detecting C compiler ABI info - done
+[0.573s] -- Detecting C compile features
+[0.573s] -- Detecting C compile features - done
+[0.576s] -- Check for working CXX compiler: /usr/bin/c++
+[0.698s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.701s] -- Detecting CXX compiler ABI info
+[0.825s] -- Detecting CXX compiler ABI info - done
+[0.838s] -- Detecting CXX compile features
+[0.838s] -- Detecting CXX compile features - done
+[0.839s]  -fuse-ld=lld -Wl,--disable-new-dtags
+[0.842s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.882s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.882s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.087s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[1.121s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.135s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.290s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.325s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.423s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.470s] -- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+[1.581s] -- Found tf2: 0.13.14 (/opt/ros/foxy/share/tf2/cmake)
+[1.594s] -- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)
+[1.670s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[1.672s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.674s] -- Looking for pthread.h
+[1.797s] -- Looking for pthread.h - found
+[1.797s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.918s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[1.919s] -- Looking for pthread_create in pthreads
+[2.037s] -- Looking for pthread_create in pthreads - not found
+[2.037s] -- Looking for pthread_create in pthread
+[2.155s] -- Looking for pthread_create in pthread - found
+[2.159s] -- Found Threads: TRUE  
+[2.646s] -- Found tf2_geometry_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_geometry_msgs/cmake)
+[2.658s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)
+[2.663s] -- Found Eigen3: TRUE (found version "3.3.7") 
+[2.693s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[2.763s] -- Found visualization_msgs: 2.0.5 (/opt/ros/foxy/share/visualization_msgs/cmake)
+[2.838s] -- Found openslam_gmapping: 0.1.2 (/home/smz/桌面/robot/install/openslam_gmapping/share/openslam_gmapping/cmake)
+[2.843s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[2.939s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.939s] -- Configured cppcheck include dirs: 
+[2.939s] -- Configured cppcheck exclude dirs and/or files: 
+[2.941s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.942s] -- Added test 'lint_cmake' to check CMake code style
+[2.942s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[2.943s] -- Added test 'uncrustify' to check C / C++ code style
+[2.944s] -- Configured uncrustify additional arguments: 
+[2.944s] -- Added test 'xmllint' to check XML markup files
+[2.949s] -- Configuring done
+[2.963s] -- Generating done
+[2.970s] -- Build files have been written to: /home/smz/桌面/robot/build/slam_gmapping

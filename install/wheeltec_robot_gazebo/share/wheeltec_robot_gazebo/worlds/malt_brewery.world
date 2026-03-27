@@ -1,0 +1,146 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="malt_brewery">
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <!-- Custom floor (use a thin box; plane visuals can be overridden in some setups) -->
+    <model name="brewery_floor_box">
+      <static>true</static>
+      <link name="floor_link">
+        <collision name="floor_col">
+          <geometry><box><size>30 30 0.02</size></box></geometry>
+        </collision>
+        <visual name="floor_vis">
+          <geometry><box><size>30 30 0.02</size></box></geometry>
+          <material>
+            <ambient>0.08 0.08 0.10 1</ambient>
+            <diffuse>0.08 0.08 0.10 1</diffuse>
+          </material>
+        </visual>
+        <pose>0 0 -0.01 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- Perimeter walls (slightly taller and darker, easier to see) -->
+    <model name="brewery_perimeter_walls">
+      <static>true</static>
+
+      <!-- North wall -->
+      <link name="wall_n">
+        <pose>0 6 0.5 0 0 0</pose>
+        <collision name="col">
+          <geometry><box><size>12 0.12 1.2</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>12 0.12 1.2</size></box></geometry>
+          <material>
+            <ambient>0.35 0.35 0.38 1</ambient>
+            <diffuse>0.35 0.35 0.38 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <!-- South wall -->
+      <link name="wall_s">
+        <pose>0 -6 0.5 0 0 0</pose>
+        <collision name="col">
+          <geometry><box><size>12 0.12 1.2</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>12 0.12 1.2</size></box></geometry>
+          <material>
+            <ambient>0.35 0.35 0.38 1</ambient>
+            <diffuse>0.35 0.35 0.38 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <!-- East wall -->
+      <link name="wall_e">
+        <pose>6 0 0.5 0 0 0</pose>
+        <collision name="col">
+          <geometry><box><size>0.12 12 1.2</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>0.12 12 1.2</size></box></geometry>
+          <material>
+            <ambient>0.35 0.35 0.38 1</ambient>
+            <diffuse>0.35 0.35 0.38 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <!-- West wall -->
+      <link name="wall_w">
+        <pose>-6 0 0.5 0 0 0</pose>
+        <collision name="col">
+          <geometry><box><size>0.12 12 1.2</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>0.12 12 1.2</size></box></geometry>
+          <material>
+            <ambient>0.35 0.35 0.38 1</ambient>
+            <diffuse>0.35 0.35 0.38 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- A blue disk at the world origin: if you see this, you're loading the updated world -->
+    <model name="world_marker_origin">
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+      <link name="origin_marker">
+        <visual name="vis">
+          <geometry>
+            <cylinder><radius>0.25</radius><length>0.01</length></cylinder>
+          </geometry>
+          <material>
+            <ambient>0.1 0.6 0.9 1</ambient>
+            <diffuse>0.1 0.6 0.9 1</diffuse>
+          </material>
+        </visual>
+        <pose>0 0 0.005 0 0 0</pose>
+      </link>
+    </model>
+
+    <!-- Discharge port workcell (placeholder geometry) -->
+    <model name="discharge_port_station">
+      <static>true</static>
+      <pose>3 0 0 0 0 0</pose>
+      <link name="station_base">
+        <collision name="base_collision">
+          <geometry>
+            <box><size>0.8 0.6 0.9</size></box>
+          </geometry>
+        </collision>
+        <visual name="base_visual">
+          <geometry>
+            <box><size>0.8 0.6 0.9</size></box>
+          </geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <pose>0 0 0.45 0 0 0</pose>
+      </link>
+
+      <!-- A red marker indicating the discharge port location -->
+      <link name="discharge_port_marker">
+        <visual name="marker_visual">
+          <geometry>
+            <cylinder><radius>0.05</radius><length>0.02</length></cylinder>
+          </geometry>
+          <material>
+            <ambient>0.9 0.1 0.1 1</ambient>
+            <diffuse>0.9 0.1 0.1 1</diffuse>
+          </material>
+        </visual>
+        <pose>0.45 0 0.95 0 0 0</pose>
+      </link>
+    </model>
+
+  </world>
+</sdf>

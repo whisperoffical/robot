@@ -1,0 +1,29 @@
+[100%] Built target serial
+-- Install configuration: ""
+-- Installing: /home/smz/桌面/robot/install/serial/lib/libserial.a
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/environment/library_path.sh
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/environment/library_path.dsv
+-- Installing: /home/smz/桌面/robot/install/serial/include/serial
+-- Installing: /home/smz/桌面/robot/install/serial/include/serial/serial.h
+-- Installing: /home/smz/桌面/robot/install/serial/include/serial/impl
+-- Installing: /home/smz/桌面/robot/install/serial/include/serial/impl/win.h
+-- Installing: /home/smz/桌面/robot/install/serial/include/serial/impl/unix.h
+-- Installing: /home/smz/桌面/robot/install/serial/include/serial/v8stdint.h
+-- Installing: /home/smz/桌面/robot/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+-- Installing: /home/smz/桌面/robot/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/environment/ament_prefix_path.sh
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/environment/ament_prefix_path.dsv
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/environment/path.sh
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/environment/path.dsv
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/local_setup.bash
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/local_setup.sh
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/local_setup.zsh
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/local_setup.dsv
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/package.dsv
+-- Installing: /home/smz/桌面/robot/install/serial/share/ament_index/resource_index/packages/serial
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/cmake/serialConfig.cmake
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/cmake/serialConfig-version.cmake
+-- Installing: /home/smz/桌面/robot/install/serial/share/serial/package.xml

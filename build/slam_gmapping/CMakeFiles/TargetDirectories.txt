@@ -1,0 +1,10 @@
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/install/strip.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/install/local.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/install.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/list_install_components.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/rebuild_cache.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/edit_cache.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/test.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/slam_gmapping.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/slam_gmapping_uninstall.dir
+/home/smz/桌面/robot/build/slam_gmapping/CMakeFiles/uninstall.dir

@@ -1,0 +1,5 @@
+[0.172s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_joy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_joy -- -j16 -l16
+[0.844s] [35m[1mScanning dependencies of target wheeltec_joy[0m
+[0.844s] [ 50%] [32mBuilding CXX object CMakeFiles/wheeltec_joy.dir/src/wheeltec_joy_control.cpp.o[0m
+[6.416s] [100%] [32m[1mLinking CXX executable wheeltec_joy[0m
+[6.744s] [100%] Built target wheeltec_joy

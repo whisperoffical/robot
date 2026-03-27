@@ -1,0 +1,57 @@
+[0.150s] Invoking command in '/home/smz/桌面/robot/build/openslam_gmapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/openslam_gmapping
+[0.304s] -- The C compiler identification is GNU 9.4.0
+[0.462s] -- The CXX compiler identification is GNU 9.4.0
+[0.466s] -- Check for working C compiler: /usr/bin/cc
+[0.611s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.613s] -- Detecting C compiler ABI info
+[0.774s] -- Detecting C compiler ABI info - done
+[0.785s] -- Detecting C compile features
+[0.786s] -- Detecting C compile features - done
+[0.788s] -- Check for working CXX compiler: /usr/bin/c++
+[0.966s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.968s] -- Detecting CXX compiler ABI info
+[1.142s] -- Detecting CXX compiler ABI info - done
+[1.157s] -- Detecting CXX compile features
+[1.158s] -- Detecting CXX compile features - done
+[1.162s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.207s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.207s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.736s] -- Configuring done
+[1.760s] -- Generating done
+[1.767s] -- Build files have been written to: /home/smz/桌面/robot/build/openslam_gmapping
+[1.780s] Invoked command in '/home/smz/桌面/robot/build/openslam_gmapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_slam/openslam_gmapping -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/openslam_gmapping
+[1.783s] Invoking command in '/home/smz/桌面/robot/build/openslam_gmapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/openslam_gmapping -- -j16 -l16
+[2.425s] [35m[1mScanning dependencies of target sensor_base[0m
+[2.425s] [35m[1mScanning dependencies of target utils[0m
+[2.425s] [  9%] [32mBuilding CXX object sensor/sensor_base/CMakeFiles/sensor_base.dir/sensor.cpp.o[0m
+[2.425s] [  9%] [32mBuilding CXX object sensor/sensor_base/CMakeFiles/sensor_base.dir/sensorreading.cpp.o[0m
+[2.425s] [ 13%] [32mBuilding CXX object utils/CMakeFiles/utils.dir/movement.cpp.o[0m
+[2.425s] [ 18%] [32mBuilding CXX object utils/CMakeFiles/utils.dir/stat.cpp.o[0m
+[2.425s] [ 22%] [32m[1mLinking CXX static library libsensor_base.a[0m
+[2.425s] [ 22%] Built target sensor_base
+[2.425s] [35m[1mScanning dependencies of target sensor_range[0m
+[2.426s] [35m[1mScanning dependencies of target sensor_odometry[0m
+[2.426s] [ 27%] [32m[1mLinking CXX static library libutils.a[0m
+[2.426s] [ 31%] [32mBuilding CXX object sensor/sensor_odometry/CMakeFiles/sensor_odometry.dir/odometrysensor.cpp.o[0m
+[2.426s] [ 36%] [32mBuilding CXX object sensor/sensor_odometry/CMakeFiles/sensor_odometry.dir/odometryreading.cpp.o[0m
+[2.426s] [ 40%] [32mBuilding CXX object sensor/sensor_range/CMakeFiles/sensor_range.dir/rangesensor.cpp.o[0m
+[2.426s] [ 45%] [32mBuilding CXX object sensor/sensor_range/CMakeFiles/sensor_range.dir/rangereading.cpp.o[0m
+[2.432s] [ 45%] Built target utils
+[2.894s] [ 50%] [32m[1mLinking CXX static library libsensor_odometry.a[0m
+[2.943s] [ 50%] Built target sensor_odometry
+[3.054s] [ 54%] [32m[1mLinking CXX static library libsensor_range.a[0m
+[3.104s] [ 54%] Built target sensor_range
+[3.125s] [35m[1mScanning dependencies of target scanmatcher[0m
+[3.149s] [ 59%] [32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/eig3.cpp.o[0m
+[3.149s] [ 63%] [32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/scanmatcherprocessor.cpp.o[0m
+[3.152s] [ 68%] [32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/smmap.cpp.o[0m
+[3.156s] [ 72%] [32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/scanmatcher.cpp.o[0m
+[4.442s] [ 77%] [32m[1mLinking CXX static library libscanmatcher.a[0m
+[4.506s] [ 77%] Built target scanmatcher
+[4.524s] [35m[1mScanning dependencies of target gridfastslam[0m
+[4.548s] [ 81%] [32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gridslamprocessor.cpp.o[0m
+[4.549s] [ 86%] [32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/motionmodel.cpp.o[0m
+[4.550s] [ 90%] [32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gfsreader.cpp.o[0m
+[4.552s] [ 95%] [32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gridslamprocessor_tree.cpp.o[0m
+[5.820s] [100%] [32m[1mLinking CXX static library libgridfastslam.a[0m
+[5.878s] [100%] Built target gridfastslam

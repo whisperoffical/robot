@@ -1,0 +1,1 @@
+Invoking command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_slam_toolbox -- -j16 -l16

@@ -1,0 +1,3 @@
+Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+Invoked command in '/home/smz/桌面/robot/build/embodied_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/embodied_robot_simulation

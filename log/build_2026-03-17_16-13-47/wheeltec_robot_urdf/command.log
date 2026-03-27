@@ -1,0 +1,2 @@
+Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_urdf': /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_urdf -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_robot_urdf
+Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_urdf' returned '1': /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_urdf -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_robot_urdf

@@ -1,0 +1,52 @@
+[0.140s] Invoking command in '/home/smz/桌面/robot/build/ldlidar_sl_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LDlidar/ldlidar14 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/ldlidar_sl_ros2
+[0.259s] -- The C compiler identification is GNU 9.4.0
+[0.406s] -- The CXX compiler identification is GNU 9.4.0
+[0.416s] -- Check for working C compiler: /usr/bin/cc
+[0.606s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.607s] -- Detecting C compiler ABI info
+[0.770s] -- Detecting C compiler ABI info - done
+[0.790s] -- Detecting C compile features
+[0.790s] -- Detecting C compile features - done
+[0.792s] -- Check for working CXX compiler: /usr/bin/c++
+[0.960s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.962s] -- Detecting CXX compiler ABI info
+[1.138s] -- Detecting CXX compiler ABI info - done
+[1.157s] -- Detecting CXX compile features
+[1.157s] -- Detecting CXX compile features - done
+[1.157s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.198s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.198s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.534s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[1.601s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.613s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.772s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.822s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.945s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.037s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.039s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.041s] -- Looking for pthread.h
+[2.201s] -- Looking for pthread.h - found
+[2.201s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.349s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[2.349s] -- Looking for pthread_create in pthreads
+[2.494s] -- Looking for pthread_create in pthreads - not found
+[2.494s] -- Looking for pthread_create in pthread
+[2.677s] -- Looking for pthread_create in pthread - found
+[2.679s] -- Found Threads: TRUE  
+[2.907s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[3.048s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[3.164s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.167s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.167s] -- Configured cppcheck include dirs: 
+[3.167s] -- Configured cppcheck exclude dirs and/or files: 
+[3.171s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.171s] -- Configured cpplint exclude dirs and/or files: 
+[3.172s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.173s] -- Added test 'lint_cmake' to check CMake code style
+[3.174s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[3.178s] -- Added test 'uncrustify' to check C / C++ code style
+[3.178s] -- Configured uncrustify additional arguments: 
+[3.180s] -- Added test 'xmllint' to check XML markup files
+[3.186s] -- Configuring done
+[3.201s] -- Generating done
+[3.208s] -- Build files have been written to: /home/smz/桌面/robot/build/ldlidar_sl_ros2

@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from wheeltec_rrt_msg/action/ChangePosition.action
+// generated code does not contain a copyright notice
+
+
+module wheeltec_rrt_msg {
+  module action {
+    @verbatim (language="comment", text=
+      "goal definition")
+    struct ChangePosition_Goal {
+      double desired_x;
+
+      double desired_y;
+    };
+    struct ChangePosition_Result {
+      @verbatim (language="comment", text=
+        "result definition")
+      boolean is_complete;
+    };
+    struct ChangePosition_Feedback {
+      @verbatim (language="comment", text=
+        "feedback")
+      double current_x;
+
+      double current_y;
+    };
+  };
+};

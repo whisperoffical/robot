@@ -1,0 +1,54 @@
+[0.190s] Invoking command in '/home/smz/桌面/robot/build/lslidar_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_lidar_ros2/LSlidar/lslidar_msgs -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/lslidar_msgs
+[0.369s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.369s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.369s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.528s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[0.560s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.563s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.734s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.778s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[0.929s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[0.945s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[1.074s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[1.195s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.196s]   list index: 1 out of range (-1, 0)
+[1.196s] Call Stack (most recent call first):
+[1.196s]   CMakeLists.txt:30 (rosidl_generate_interfaces)
+[1.196s] 
+[1.196s] 
+[1.196s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.196s]   list index: 1 out of range (-1, 0)
+[1.196s] Call Stack (most recent call first):
+[1.196s]   CMakeLists.txt:30 (rosidl_generate_interfaces)
+[1.196s] 
+[1.196s] 
+[1.196s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.197s]   list index: 1 out of range (-1, 0)
+[1.197s] Call Stack (most recent call first):
+[1.197s]   CMakeLists.txt:30 (rosidl_generate_interfaces)
+[1.197s] 
+[1.197s] 
+[1.197s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.197s]   list index: 1 out of range (-1, 0)
+[1.197s] Call Stack (most recent call first):
+[1.197s]   CMakeLists.txt:30 (rosidl_generate_interfaces)
+[1.197s] 
+[1.197s] 
+[1.197s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.198s]   list index: 1 out of range (-1, 0)
+[1.198s] Call Stack (most recent call first):
+[1.198s]   CMakeLists.txt:30 (rosidl_generate_interfaces)
+[1.198s] 
+[1.198s] 
+[1.223s] CMake Error at /opt/ros/foxy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake:67 (message):
+[1.223s]   Target dependency
+[1.223s]   '/robot/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarDifop.idl'
+[1.223s]   does not exist
+[1.223s] Call Stack (most recent call first):
+[1.223s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.224s]   /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.224s]   CMakeLists.txt:30 (rosidl_generate_interfaces)
+[1.224s] 
+[1.224s] 
+[1.224s] -- Configuring incomplete, errors occurred!
+[1.224s] See also "/home/smz/桌面/robot/build/lslidar_msgs/CMakeFiles/CMakeOutput.log".

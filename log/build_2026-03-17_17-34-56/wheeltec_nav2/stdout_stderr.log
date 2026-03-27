@@ -1,0 +1,57 @@
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Found nav2_bringup: 0.4.7 (/opt/ros/foxy/share/nav2_bringup/cmake)
+-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/smz/桌面/robot/build/wheeltec_nav2
+-- Install configuration: ""
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/__pycache__
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/__pycache__/wheeltec_nav2.launch.cpython-38.pyc
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/navigation_launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/bringup_nomap_launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/bringup_launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/rviz_view_launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/save_map.launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/localization_launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/launch/wheeltec_nav2.launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/map
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/map/WHEELTEC.pgm
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/map/WHEELTEC.yaml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_and_round_robin_recovery.xml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_distance.xml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/follow_point.xml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_speed.xml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/bt_nav2.xml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/nav2_params.yaml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params.yaml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_time.xml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_rtab_params.yaml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/navigate_w_replanning_and_recovery.xml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/param/rrt_navigate_w_replanning_time.xml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/rviz
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/rviz/nav2_namespaced_view.rviz
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/rviz/nav2.rviz
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/rviz/nav2_default_view.rviz
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/ament_index/resource_index/package_run_dependencies/wheeltec_nav2
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/ament_index/resource_index/parent_prefix_path/wheeltec_nav2
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/environment/ament_prefix_path.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/environment/ament_prefix_path.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/environment/path.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/environment/path.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.bash
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.zsh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/package.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/ament_index/resource_index/packages/wheeltec_nav2
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/cmake/wheeltec_nav2Config.cmake
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/cmake/wheeltec_nav2Config-version.cmake
+-- Installing: /home/smz/桌面/robot/install/wheeltec_nav2/share/wheeltec_nav2/package.xml

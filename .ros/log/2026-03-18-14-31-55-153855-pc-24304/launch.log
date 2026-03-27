@@ -1,0 +1,11 @@
+1773815515.1588056 [INFO] [launch]: All log files can be found below /home/smz/桌面/robot/.ros/log/2026-03-18-14-31-55-153855-pc-24304
+1773815515.1590593 [INFO] [launch]: Default logging verbosity is set to INFO
+1773815515.5667362 [INFO] [gzserver-1]: process started with pid [24306]
+1773815515.5670416 [INFO] [gzclient   -2]: process started with pid [24308]
+1773815515.5671883 [INFO] [robot_state_publisher-3]: process started with pid [24311]
+1773815515.5673223 [INFO] [spawn_entity.py-4]: process started with pid [24313]
+1773815515.5674527 [INFO] [static_transform_publisher-5]: process started with pid [24316]
+1773815515.5675797 [INFO] [filter_system_mock.py-6]: process started with pid [24318]
+1773815515.5677090 [INFO] [malt_task_state_machine.py-7]: process started with pid [24320]
+1773815516.0132263 [ERROR] [malt_task_state_machine.py-7]: process has died [pid 24320, exit code 1, cmd '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/malt_task_state_machine.py --ros-args -r __node:=malt_task_state_machine --params-file /tmp/launch_params_krls4tc6 --params-file /tmp/launch_params_ovf4zg39 --params-file /tmp/launch_params_rwmzoa38'].
+1773815516.9148183 [INFO] [spawn_entity.py-4]: process has finished cleanly [pid 24313]

@@ -1,0 +1,28 @@
+[0.000000] (-) TimerEvent: {}
+[0.000119] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.000220] (-) JobUnselected: {'identifier': 'astra_camera'}
+[0.000274] (-) JobUnselected: {'identifier': 'astra_camera_msgs'}
+[0.000379] (-) JobUnselected: {'identifier': 'embodied_robot_simulation'}
+[0.000415] (-) JobUnselected: {'identifier': 'ldlidar_sl_ros2'}
+[0.000455] (-) JobUnselected: {'identifier': 'ldlidar_stl_ros2'}
+[0.000503] (-) JobUnselected: {'identifier': 'lslidar_driver'}
+[0.000537] (-) JobUnselected: {'identifier': 'lslidar_msgs'}
+[0.000570] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.000634] (-) JobUnselected: {'identifier': 'serial'}
+[0.000724] (-) JobUnselected: {'identifier': 'slam_gmapping'}
+[0.000766] (-) JobUnselected: {'identifier': 'turn_on_wheeltec_robot'}
+[0.000841] (-) JobUnselected: {'identifier': 'usb_cam'}
+[0.001025] (-) JobUnselected: {'identifier': 'wheeltec_cartographer'}
+[0.001093] (-) JobUnselected: {'identifier': 'wheeltec_joy'}
+[0.001127] (-) JobUnselected: {'identifier': 'wheeltec_nav2'}
+[0.001159] (-) JobUnselected: {'identifier': 'wheeltec_robot_keyboard'}
+[0.001191] (-) JobUnselected: {'identifier': 'wheeltec_robot_msg'}
+[0.001390] (-) JobUnselected: {'identifier': 'wheeltec_robot_rrt'}
+[0.001432] (-) JobUnselected: {'identifier': 'wheeltec_robot_rtab'}
+[0.001465] (-) JobUnselected: {'identifier': 'wheeltec_robot_urdf'}
+[0.001560] (-) JobUnselected: {'identifier': 'wheeltec_rrt_msg'}
+[0.001620] (-) JobUnselected: {'identifier': 'wheeltec_slam_toolbox'}
+[0.001802] (wheeltec_robot_gazebo) JobQueued: {'identifier': 'wheeltec_robot_gazebo', 'dependencies': OrderedDict([('wheeltec_robot_urdf', '/home/smz/桌面/robot/install/wheeltec_robot_urdf')])}
+[0.001869] (wheeltec_robot_gazebo) JobStarted: {'identifier': 'wheeltec_robot_gazebo'}
+[0.011193] (wheeltec_robot_gazebo) JobEnded: {'identifier': 'wheeltec_robot_gazebo', 'rc': 1}
+[0.021970] (-) EventReactorShutdown: {}

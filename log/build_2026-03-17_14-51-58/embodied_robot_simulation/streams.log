@@ -1,0 +1,66 @@
+[0.146s] Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/src/embodied_robot_simulation -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/embodied_robot_simulation
+[0.209s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.210s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.516s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.543s] -- Found rclpy: 1.0.13 (/opt/ros/foxy/share/rclpy/cmake)
+[0.546s] -- Found gazebo_ros: 3.5.3 (/opt/ros/foxy/share/gazebo_ros/cmake)
+[0.640s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.647s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.880s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.983s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[0.985s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.461s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[1.619s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+[1.634s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.642s] -- Searching for dependencies of ignition-math6
+[1.646s] -- Looking for OGRE...
+[1.654s] -- Found Ogre Ghadamon (1.9.0)
+[1.655s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[1.669s] -- Looking for OGRE_Paging...
+[1.669s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[1.669s] -- Looking for OGRE_Terrain...
+[1.671s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[1.671s] -- Looking for OGRE_Property...
+[1.671s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[1.671s] -- Looking for OGRE_RTShaderSystem...
+[1.671s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[1.671s] -- Looking for OGRE_Volume...
+[1.672s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[1.672s] -- Looking for OGRE_Overlay...
+[1.672s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[1.918s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.925s] -- Looking for ignition-transport8 -- found version 8.3.0
+[1.925s] -- Searching for dependencies of ignition-transport8
+[1.955s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+[1.976s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.983s] -- Checking for module 'libzmq >= 4'
+[2.080s] --   Found libzmq , version 4.3.2
+[2.195s] -- Checking for module 'uuid'
+[2.235s] --   Found uuid, version 2.34.0
+[2.371s] -- Looking for ignition-msgs5 -- found version 5.10.0
+[2.372s] -- Searching for dependencies of ignition-msgs5
+[2.411s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.423s] -- Checking for module 'tinyxml2'
+[2.477s] --   Found tinyxml2, version 6.2.0
+[2.658s] -- Looking for ignition-msgs5 -- found version 5.10.0
+[2.658s] -- Looking for ignition-common3 -- found version 3.14.2
+[2.659s] -- Searching for dependencies of ignition-common3
+[2.659s] -- Looking for dlfcn.h - found
+[2.659s] -- Looking for libdl - found
+[2.683s] -- Searching for <ignition-common3> component [graphics]
+[2.685s] -- Looking for ignition-common3-graphics -- found version 3.14.2
+[2.686s] -- Searching for dependencies of ignition-common3-graphics
+[2.686s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.692s] -- Looking for ignition-fuel_tools4 -- found version 4.6.0
+[2.693s] -- Searching for dependencies of ignition-fuel_tools4
+[2.745s] -- Checking for module 'jsoncpp'
+[2.779s] --   Found jsoncpp, version 1.7.4
+[2.884s] -- Checking for module 'libzip'
+[2.915s] --   Found libzip, version 1.5.1
+[3.008s] -- Looking for ignition-common3 -- found version 3.14.2
+[3.008s] -- Looking for ignition-math6 -- found version 6.15.1
+[3.009s] -- Looking for ignition-msgs5 -- found version 5.10.0
+[3.011s] -- Gazebo version: 11.11
+[3.120s] -- Configuring done
+[3.127s] -- Generating done
+[3.132s] -- Build files have been written to: /home/smz/桌面/robot/build/embodied_robot_simulation

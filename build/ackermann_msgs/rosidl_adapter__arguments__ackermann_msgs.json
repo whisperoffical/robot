@@ -1,0 +1,7 @@
+{
+  "package_name": "ackermann_msgs",
+  "non_idl_tuples": [
+    "/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/ackermann_msgs-ros2:msg/AckermannDrive.msg",
+    "/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/ackermann_msgs-ros2:msg/AckermannDriveStamped.msg"
+  ]
+}

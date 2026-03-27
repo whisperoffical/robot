@@ -1,0 +1,46 @@
+[0.178s] Invoking command in '/home/smz/桌面/robot/build/usb_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/usb_cam -- -j16 -l16
+[0.341s] [ 33%] Built target usb_cam
+[0.342s] [ 66%] Built target usb_cam_node_exe
+[0.407s] [100%] Built target usb_cam_node
+[0.671s] Invoked command in '/home/smz/桌面/robot/build/usb_cam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/usb_cam -- -j16 -l16
+[0.677s] Invoking command in '/home/smz/桌面/robot/build/usb_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/usb_cam
+[0.736s] -- Install configuration: ""
+[0.736s] -- Installing: /home/smz/桌面/robot/install/usb_cam/lib/usb_cam/usb_cam_node_exe
+[0.737s] -- Set runtime path of "/home/smz/桌面/robot/install/usb_cam/lib/usb_cam/usb_cam_node_exe" to ""
+[0.737s] -- Installing: /home/smz/桌面/robot/install/usb_cam/lib/usb_cam/show_image.py
+[0.737s] -- Installing: /home/smz/桌面/robot/install/usb_cam/include
+[0.738s] -- Installing: /home/smz/桌面/robot/install/usb_cam/include/usb_cam
+[0.738s] -- Installing: /home/smz/桌面/robot/install/usb_cam/include/usb_cam/usb_cam_node.hpp
+[0.739s] -- Installing: /home/smz/桌面/robot/install/usb_cam/include/usb_cam/usb_cam_utils.hpp
+[0.740s] -- Installing: /home/smz/桌面/robot/install/usb_cam/include/usb_cam/usb_cam.hpp
+[0.740s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/environment/library_path.sh
+[0.741s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/environment/library_path.dsv
+[0.741s] -- Installing: /home/smz/桌面/robot/install/usb_cam/lib/libusb_cam.so
+[0.741s] -- Set runtime path of "/home/smz/桌面/robot/install/usb_cam/lib/libusb_cam.so" to ""
+[0.741s] -- Installing: /home/smz/桌面/robot/install/usb_cam/lib/libusb_cam_node.so
+[0.741s] -- Set runtime path of "/home/smz/桌面/robot/install/usb_cam/lib/libusb_cam_node.so" to ""
+[0.741s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/launch
+[0.741s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/launch/demo.launch.py
+[0.741s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/config
+[0.741s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/config/params.yaml
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/config/camera_info.yaml
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/ament_index/resource_index/package_run_dependencies/usb_cam
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/ament_index/resource_index/parent_prefix_path/usb_cam
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/environment/ament_prefix_path.sh
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/environment/ament_prefix_path.dsv
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/environment/path.sh
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/environment/path.dsv
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/local_setup.bash
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/local_setup.sh
+[0.742s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/local_setup.zsh
+[0.749s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/local_setup.dsv
+[0.750s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/package.dsv
+[0.751s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/ament_index/resource_index/packages/usb_cam
+[0.752s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/ament_index/resource_index/rclcpp_components/usb_cam
+[0.753s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.755s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.756s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/cmake/ament_cmake_export_libraries-extras.cmake
+[0.756s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/cmake/usb_camConfig.cmake
+[0.756s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/cmake/usb_camConfig-version.cmake
+[0.757s] -- Installing: /home/smz/桌面/robot/install/usb_cam/share/usb_cam/package.xml
+[1.014s] Invoked command in '/home/smz/桌面/robot/build/usb_cam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/usb_cam

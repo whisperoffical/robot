@@ -1,0 +1,27 @@
+[0.188s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_cartographer -- -j16 -l16
+[0.656s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_cartographer -- -j16 -l16
+[0.657s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_cartographer
+[0.721s] -- Install configuration: ""
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/launch
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/launch/slam_rtabmap.launch.py
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/launch/cartographer.launch.py
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/launch/turtlebot3_scan.launch.py
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/launch/realsense_d400.launch.py
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/config
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/config/cartographer.lua
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/ament_index/resource_index/package_run_dependencies/wheeltec_cartographer
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/ament_index/resource_index/parent_prefix_path/wheeltec_cartographer
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/environment/ament_prefix_path.sh
+[0.722s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/environment/ament_prefix_path.dsv
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/environment/path.sh
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/environment/path.dsv
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/local_setup.bash
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/local_setup.sh
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/local_setup.zsh
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/local_setup.dsv
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/package.dsv
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/ament_index/resource_index/packages/wheeltec_cartographer
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/cmake/wheeltec_cartographerConfig.cmake
+[0.723s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/cmake/wheeltec_cartographerConfig-version.cmake
+[0.724s] -- Up-to-date: /home/smz/桌面/robot/install/wheeltec_cartographer/share/wheeltec_cartographer/package.xml
+[0.864s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_cartographer

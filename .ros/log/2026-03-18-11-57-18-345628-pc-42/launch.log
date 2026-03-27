@@ -1,0 +1,12 @@
+1773806238.3508716 [INFO] [launch]: All log files can be found below /home/smz/桌面/robot/.ros/log/2026-03-18-11-57-18-345628-pc-42
+1773806238.3512144 [INFO] [launch]: Default logging verbosity is set to INFO
+1773806238.6595244 [INFO] [gzserver-1]: process started with pid [44]
+1773806238.6599016 [INFO] [robot_state_publisher-2]: process started with pid [47]
+1773806238.6600842 [INFO] [spawn_entity.py-3]: process started with pid [49]
+1773806238.6601946 [INFO] [static_transform_publisher-4]: process started with pid [51]
+1773806238.6602833 [INFO] [filter_system_mock.py-5]: process started with pid [53]
+1773806238.6771593 [ERROR] [static_transform_publisher-4]: process has died [pid 51, exit code 1, cmd '/opt/ros/foxy/lib/tf2_ros/static_transform_publisher 3.45 0 0.95 0 0 0 odom_combined discharge_port_frame --ros-args -r __node:=discharge_port_tf --params-file /tmp/launch_params_wxpve5tb'].
+1773806238.6773727 [ERROR] [robot_state_publisher-2]: process has died [pid 47, exit code 1, cmd '/opt/ros/foxy/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_60tuudfq --params-file /tmp/launch_params_c0e0by1x'].
+1773806238.8081639 [ERROR] [filter_system_mock.py-5]: process has died [pid 53, exit code 1, cmd '/home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/filter_system_mock.py --ros-args -r __node:=filter_system_mock --params-file /tmp/launch_params_ydwws814'].
+1773806238.9492481 [ERROR] [spawn_entity.py-3]: process has died [pid 49, exit code 1, cmd '/opt/ros/foxy/lib/gazebo_ros/spawn_entity.py -entity wheeltec_robot -topic robot_description -x 0.0 -y 0.0 -Y 0.0 --ros-args'].
+1773806239.0131965 [ERROR] [gzserver-1]: process has died [pid 44, exit code 255, cmd 'gzserver /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/worlds/malt_brewery.world      --verbose                                                                -s libgazebo_ros_init.so   -s libgazebo_ros_factory.so   -s libgazebo_ros_force_system.so       '].

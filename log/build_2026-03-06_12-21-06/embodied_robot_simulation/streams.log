@@ -1,0 +1,90 @@
+[0.025s] Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+[0.066s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.089s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.251s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.263s] -- Found rclpy: 1.0.13 (/opt/ros/foxy/share/rclpy/cmake)
+[0.263s] -- Found gazebo_ros: 3.5.3 (/opt/ros/foxy/share/gazebo_ros/cmake)
+[0.295s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.298s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.435s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.477s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[0.478s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.663s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.705s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+[0.707s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.716s] -- Searching for dependencies of ignition-math6
+[0.717s] -- Looking for OGRE...
+[0.724s] -- Found Ogre Ghadamon (1.9.0)
+[0.724s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.733s] -- Looking for OGRE_Paging...
+[0.734s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.734s] -- Looking for OGRE_Terrain...
+[0.734s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.734s] -- Looking for OGRE_Property...
+[0.734s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.734s] -- Looking for OGRE_RTShaderSystem...
+[0.734s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.735s] -- Looking for OGRE_Volume...
+[0.735s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.735s] -- Looking for OGRE_Overlay...
+[0.735s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[0.838s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.838s] -- Looking for ignition-transport8 -- found version 8.3.0
+[0.839s] -- Searching for dependencies of ignition-transport8
+[0.865s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+[0.882s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.892s] -- Checking for module 'libzmq >= 4'
+[0.934s] --   Found libzmq , version 4.3.2
+[1.061s] -- Checking for module 'uuid'
+[1.113s] --   Found uuid, version 2.34.0
+[1.229s] -- Looking for ignition-msgs5 -- found version 5.10.0
+[1.230s] -- Searching for dependencies of ignition-msgs5
+[1.261s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.271s] -- Checking for module 'tinyxml2'
+[1.312s] --   Found tinyxml2, version 6.2.0
+[1.437s] -- Looking for ignition-msgs5 -- found version 5.10.0
+[1.438s] -- Looking for ignition-common3 -- found version 3.14.2
+[1.439s] -- Searching for dependencies of ignition-common3
+[1.439s] -- Looking for dlfcn.h - found
+[1.439s] -- Looking for libdl - found
+[1.455s] -- Searching for <ignition-common3> component [graphics]
+[1.456s] -- Looking for ignition-common3-graphics -- found version 3.14.2
+[1.456s] -- Searching for dependencies of ignition-common3-graphics
+[1.457s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.458s] -- Looking for ignition-fuel_tools4 -- found version 4.6.0
+[1.458s] -- Searching for dependencies of ignition-fuel_tools4
+[1.512s] -- Checking for module 'jsoncpp'
+[1.560s] --   Found jsoncpp, version 1.7.4
+[1.694s] -- Checking for module 'libzip'
+[1.742s] --   Found libzip, version 1.5.1
+[1.883s] -- Looking for ignition-common3 -- found version 3.14.2
+[1.883s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.884s] -- Looking for ignition-msgs5 -- found version 5.10.0
+[1.887s] -- Gazebo version: 11.11
+[1.960s] -- Configuring done
+[1.963s] -- Generating done
+[1.966s] -- Build files have been written to: /home/smz/桌面/robot/build/embodied_robot_simulation
+[2.012s] Invoked command in '/home/smz/桌面/robot/build/embodied_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+[2.036s] Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/embodied_robot_simulation
+[2.049s] -- Install configuration: ""
+[2.049s] -- Execute custom install script
+[2.049s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/launch/simulation.launch.py
+[2.050s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/launch/simulation.launch.py
+[2.050s] -- Symlinking: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/models/robot.urdf
+[2.070s] -- Symlinking: /home/smz/桌面/robot/install/embodied_robot_simulation/lib/embodied_robot_simulation/robot_controller.py
+[2.081s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/package_run_dependencies/embodied_robot_simulation
+[2.082s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/parent_prefix_path/embodied_robot_simulation
+[2.082s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/ament_prefix_path.sh
+[2.083s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/ament_prefix_path.dsv
+[2.084s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/path.sh
+[2.084s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/path.dsv
+[2.085s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.bash
+[2.086s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.sh
+[2.086s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.zsh
+[2.087s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.dsv
+[2.087s] -- Symlinking: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/package.dsv
+[2.103s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/packages/embodied_robot_simulation
+[2.104s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/cmake/embodied_robot_simulationConfig.cmake
+[2.104s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/cmake/embodied_robot_simulationConfig-version.cmake
+[2.105s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/package.xml
+[2.110s] Invoked command in '/home/smz/桌面/robot/build/embodied_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/embodied_robot_simulation

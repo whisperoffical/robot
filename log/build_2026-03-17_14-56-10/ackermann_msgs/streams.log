@@ -1,0 +1,34 @@
+[0.161s] Invoking command in '/home/smz/桌面/robot/build/ackermann_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/ackermann_msgs-ros2 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/ackermann_msgs
+[0.734s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.735s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.735s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.735s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[0.735s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.735s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.828s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.871s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[1.057s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[1.428s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.429s]   list index: 1 out of range (-1, 0)
+[1.429s] Call Stack (most recent call first):
+[1.429s]   CMakeLists.txt:25 (rosidl_generate_interfaces)
+[1.429s] 
+[1.429s] 
+[1.429s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.429s]   list index: 1 out of range (-1, 0)
+[1.429s] Call Stack (most recent call first):
+[1.430s]   CMakeLists.txt:25 (rosidl_generate_interfaces)
+[1.430s] 
+[1.430s] 
+[1.451s] CMake Error at /opt/ros/foxy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake:67 (message):
+[1.451s]   Target dependency
+[1.451s]   '/robot/build/ackermann_msgs/rosidl_adapter/ackermann_msgs/msg/AckermannDrive.idl'
+[1.451s]   does not exist
+[1.451s] Call Stack (most recent call first):
+[1.451s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.452s]   /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.452s]   CMakeLists.txt:25 (rosidl_generate_interfaces)
+[1.452s] 
+[1.452s] 
+[1.453s] -- Configuring incomplete, errors occurred!
+[1.454s] See also "/home/smz/桌面/robot/build/ackermann_msgs/CMakeFiles/CMakeOutput.log".

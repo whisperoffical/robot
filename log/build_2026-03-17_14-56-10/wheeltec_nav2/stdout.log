@@ -1,0 +1,4 @@
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Configuring incomplete, errors occurred!
+See also "/home/smz/桌面/robot/build/wheeltec_nav2/CMakeFiles/CMakeOutput.log".

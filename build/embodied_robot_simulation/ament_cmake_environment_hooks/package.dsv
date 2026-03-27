@@ -1,0 +1,4 @@
+source;share/embodied_robot_simulation/local_setup.bash
+source;share/embodied_robot_simulation/local_setup.dsv
+source;share/embodied_robot_simulation/local_setup.sh
+source;share/embodied_robot_simulation/local_setup.zsh

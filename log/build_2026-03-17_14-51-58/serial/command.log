@@ -1,0 +1,3 @@
+Invoking command in '/home/smz/桌面/robot/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/serial
+Invoked command in '/home/smz/桌面/robot/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/serial
+Invoking command in '/home/smz/桌面/robot/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/serial -- -j16 -l16

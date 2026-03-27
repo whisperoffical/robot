@@ -1,0 +1,25 @@
+[0.176s] Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+[0.653s] Invoked command in '/home/smz/桌面/robot/build/embodied_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+[0.669s] Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/embodied_robot_simulation
+[0.733s] -- Install configuration: ""
+[0.735s] -- Execute custom install script
+[0.736s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/launch/simulation.launch.py
+[0.737s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/launch/simulation.launch.py
+[0.748s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/models/robot.urdf
+[0.749s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/lib/embodied_robot_simulation/robot_controller.py
+[0.751s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/package_run_dependencies/embodied_robot_simulation
+[0.752s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/parent_prefix_path/embodied_robot_simulation
+[0.752s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/ament_prefix_path.sh
+[0.752s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/ament_prefix_path.dsv
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/path.sh
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/path.dsv
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.bash
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.sh
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.zsh
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.dsv
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/package.dsv
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/packages/embodied_robot_simulation
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/cmake/embodied_robot_simulationConfig.cmake
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/cmake/embodied_robot_simulationConfig-version.cmake
+[0.753s] -- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/package.xml
+[0.816s] Invoked command in '/home/smz/桌面/robot/build/embodied_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/embodied_robot_simulation

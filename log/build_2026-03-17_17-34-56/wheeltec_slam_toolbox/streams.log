@@ -1,0 +1,32 @@
+[0.038s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_slam_toolbox -- -j16 -l16
+[0.105s] [35m[1mScanning dependencies of target talker[0m
+[0.165s] [ 50%] [32mBuilding CXX object CMakeFiles/talker.dir/src/publisher_member_function.cpp.o[0m
+[2.836s] [100%] [32m[1mLinking CXX executable talker[0m
+[3.031s] [100%] Built target talker
+[3.052s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_slam_toolbox -- -j16 -l16
+[3.058s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_slam_toolbox
+[3.072s] -- Install configuration: ""
+[3.072s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/lib/wheeltec_slam_toolbox/talker
+[3.073s] -- Set runtime path of "/home/smz/桌面/robot/install/wheeltec_slam_toolbox/lib/wheeltec_slam_toolbox/talker" to ""
+[3.074s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/config
+[3.074s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/config/mapper_params_online_async.yaml
+[3.074s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/config/mapper_params_online_sync.yaml
+[3.074s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/launch
+[3.075s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/launch/online_sync.launch.py
+[3.075s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/launch/online_async_launch.py
+[3.075s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/ament_index/resource_index/package_run_dependencies/wheeltec_slam_toolbox
+[3.076s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/ament_index/resource_index/parent_prefix_path/wheeltec_slam_toolbox
+[3.076s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/environment/ament_prefix_path.sh
+[3.076s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/environment/ament_prefix_path.dsv
+[3.076s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/environment/path.sh
+[3.076s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/environment/path.dsv
+[3.077s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/local_setup.bash
+[3.077s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/local_setup.sh
+[3.077s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/local_setup.zsh
+[3.077s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/local_setup.dsv
+[3.077s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/package.dsv
+[3.077s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/ament_index/resource_index/packages/wheeltec_slam_toolbox
+[3.078s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/cmake/wheeltec_slam_toolboxConfig.cmake
+[3.078s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/cmake/wheeltec_slam_toolboxConfig-version.cmake
+[3.079s] -- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/package.xml
+[3.081s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_slam_toolbox

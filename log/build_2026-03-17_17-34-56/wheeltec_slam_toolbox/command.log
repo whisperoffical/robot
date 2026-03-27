@@ -1,0 +1,4 @@
+Invoking command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_slam_toolbox -- -j16 -l16
+Invoked command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_slam_toolbox -- -j16 -l16
+Invoking command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_slam_toolbox
+Invoked command in '/home/smz/桌面/robot/build/wheeltec_slam_toolbox' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_slam_toolbox

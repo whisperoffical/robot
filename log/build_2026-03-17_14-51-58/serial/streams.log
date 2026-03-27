@@ -1,0 +1,46 @@
+[0.145s] Invoking command in '/home/smz/桌面/robot/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/serial
+[0.281s] -- The C compiler identification is GNU 9.4.0
+[0.449s] -- The CXX compiler identification is GNU 9.4.0
+[0.453s] -- Check for working C compiler: /usr/bin/cc
+[0.617s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.617s] -- Detecting C compiler ABI info
+[0.785s] -- Detecting C compiler ABI info - done
+[0.800s] -- Detecting C compile features
+[0.800s] -- Detecting C compile features - done
+[0.802s] -- Check for working CXX compiler: /usr/bin/c++
+[0.994s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.995s] -- Detecting CXX compiler ABI info
+[1.196s] -- Detecting CXX compiler ABI info - done
+[1.217s] -- Detecting CXX compile features
+[1.217s] -- Detecting CXX compile features - done
+[1.220s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[1.223s] -- Found ament_cmake_core: 0.9.12 (/opt/ros/foxy/share/ament_cmake_core/cmake)
+[1.273s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.273s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.642s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.658s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.887s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.933s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.062s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.245s] -- Configuring done
+[2.252s] -- Generating done
+[2.256s] -- Build files have been written to: /home/smz/桌面/robot/build/serial
+[2.317s] Invoked command in '/home/smz/桌面/robot/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/serial
+[2.319s] Invoking command in '/home/smz/桌面/robot/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/serial -- -j16 -l16
+[2.512s] [35m[1mScanning dependencies of target serial[0m
+[2.512s] [ 25%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[2.512s] [ 50%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[2.513s] [ 75%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[2.835s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2/src/impl/list_ports/list_ports_linux.cc:[m[K In function ‘[01m[Kstd::vector<std::__cxx11::basic_string<char> > glob(const std::vector<std::__cxx11::basic_string<char> >&)[m[K’:
+[2.836s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2/src/impl/list_ports/list_ports_linux.cc:66:40:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+[2.836s]    66 |     for(int path_index = 0; [01;35m[Kpath_index < glob_results.gl_pathc[m[K; path_index++)
+[2.836s]       |                             [01;35m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.836s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2/src/impl/list_ports/list_ports_linux.cc:57:9:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kglob_retval[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[2.836s]    57 |     int [01;35m[Kglob_retval[m[K = glob(patterns[0].c_str(), 0, NULL, &glob_results);
+[2.836s]       |         [01;35m[K^~~~~~~~~~~[m[K
+[2.840s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2/src/impl/list_ports/list_ports_linux.cc:[m[K In function ‘[01m[Kstd::string format(const char*, ...)[m[K’:
+[2.840s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/serial_ros2/src/impl/list_ports/list_ports_linux.cc:246:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+[2.840s]   246 |         else if( [01;35m[Kreturn_value >= buffer_size_bytes[m[K )
+[2.840s]       |                  [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[3.054s] [100%] [32m[1mLinking CXX static library libserial.a[0m
+[3.117s] [100%] Built target serial

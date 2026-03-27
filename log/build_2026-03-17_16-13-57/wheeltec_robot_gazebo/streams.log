@@ -1,0 +1,49 @@
+[0.018s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_robot_gazebo
+[0.113s] -- The C compiler identification is GNU 9.4.0
+[0.192s] -- The CXX compiler identification is GNU 9.4.0
+[0.196s] -- Check for working C compiler: /usr/bin/cc
+[0.308s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.309s] -- Detecting C compiler ABI info
+[0.414s] -- Detecting C compiler ABI info - done
+[0.424s] -- Detecting C compile features
+[0.424s] -- Detecting C compile features - done
+[0.427s] -- Check for working CXX compiler: /usr/bin/c++
+[0.535s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.537s] -- Detecting CXX compiler ABI info
+[0.663s] -- Detecting CXX compiler ABI info - done
+[0.674s] -- Detecting CXX compile features
+[0.674s] -- Detecting CXX compile features - done
+[0.676s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.709s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.709s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.959s] -- Configuring done
+[0.962s] -- Generating done
+[0.964s] -- Build files have been written to: /home/smz/桌面/robot/build/wheeltec_robot_gazebo
+[0.968s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_robot_gazebo
+[0.972s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_robot_gazebo -- -j16 -l16
+[1.044s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_robot_gazebo -- -j16 -l16
+[1.047s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_robot_gazebo
+[1.062s] -- Install configuration: ""
+[1.063s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch
+[1.064s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/malt_gazebo_bringup.launch.py
+[1.065s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/worlds
+[1.065s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/worlds/malt_brewery.world
+[1.066s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf
+[1.066s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_4wd_gazebo.urdf.xacro
+[1.066s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/filter_system_mock.py
+[1.066s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/package_run_dependencies/wheeltec_robot_gazebo
+[1.066s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/parent_prefix_path/wheeltec_robot_gazebo
+[1.066s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/ament_prefix_path.sh
+[1.066s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/ament_prefix_path.dsv
+[1.067s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/path.sh
+[1.067s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/path.dsv
+[1.068s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.bash
+[1.069s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.sh
+[1.069s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.zsh
+[1.070s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.dsv
+[1.070s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.dsv
+[1.071s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/packages/wheeltec_robot_gazebo
+[1.071s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/cmake/wheeltec_robot_gazeboConfig.cmake
+[1.071s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/cmake/wheeltec_robot_gazeboConfig-version.cmake
+[1.072s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.xml
+[1.072s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smz/桌面/robot/install/wheeltec_robot_urdf:/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_robot_gazebo

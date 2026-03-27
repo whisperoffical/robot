@@ -1,0 +1,3 @@
+# Ignore this package during colcon build
+# Reason: its develop install drops a site.py into overlay site-packages,
+# which shadows Python stdlib 'site' and breaks ROS 2 Python nodes.

@@ -1,0 +1,15 @@
+1773814177.8671372 [INFO] [launch]: All log files can be found below /home/smz/桌面/robot/.ros/log/2026-03-18-14-09-37-860854-pc-21508
+1773814177.8677480 [INFO] [launch]: Default logging verbosity is set to INFO
+1773814178.2709045 [INFO] [gzserver-1]: process started with pid [21520]
+1773814178.2711136 [ERROR] [gzserver-1]: process has died [pid 21520, exit code 2, cmd 'gzserver /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_gazebo/worlds/malt_brewery.world      --verbose                                                                -s libgazebo_ros_init.so   -s libgazebo_ros_factory.so   -s libgazebo_ros_force_system.so       '].
+1773814178.2712924 [INFO] [gzclient --verbose  -2]: process started with pid [21522]
+1773814178.2714016 [INFO] [robot_state_publisher-3]: process started with pid [21524]
+1773814178.2714841 [INFO] [spawn_entity.py-4]: process started with pid [21527]
+1773814178.2715573 [INFO] [static_transform_publisher-5]: process started with pid [21529]
+1773814178.2716424 [INFO] [filter_system_mock.py-6]: process started with pid [21531]
+1773814207.5232213 [ERROR] [gzclient --verbose  -2]: process has died [pid 21522, exit code 255, cmd 'gzclient --verbose  '].
+1773814208.7213488 [ERROR] [spawn_entity.py-4]: process has died [pid 21527, exit code 1, cmd '/opt/ros/foxy/lib/gazebo_ros/spawn_entity.py -entity wheeltec_robot -topic robot_description -x 0.0 -y 0.0 -Y 0.0 --ros-args'].
+1773814234.6357701 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1773814234.6529186 [INFO] [robot_state_publisher-3]: process has finished cleanly [pid 21524]
+1773814234.6535599 [INFO] [static_transform_publisher-5]: process has finished cleanly [pid 21529]
+1773814234.6668158 [INFO] [filter_system_mock.py-6]: process has finished cleanly [pid 21531]

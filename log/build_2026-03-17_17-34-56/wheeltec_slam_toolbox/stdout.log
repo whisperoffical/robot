@@ -1,0 +1,28 @@
+[35m[1mScanning dependencies of target talker[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/talker.dir/src/publisher_member_function.cpp.o[0m
+[100%] [32m[1mLinking CXX executable talker[0m
+[100%] Built target talker
+-- Install configuration: ""
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/lib/wheeltec_slam_toolbox/talker
+-- Set runtime path of "/home/smz/桌面/robot/install/wheeltec_slam_toolbox/lib/wheeltec_slam_toolbox/talker" to ""
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/config
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/config/mapper_params_online_async.yaml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/config/mapper_params_online_sync.yaml
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/launch
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/launch/online_sync.launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/launch/online_async_launch.py
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/ament_index/resource_index/package_run_dependencies/wheeltec_slam_toolbox
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/ament_index/resource_index/parent_prefix_path/wheeltec_slam_toolbox
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/environment/ament_prefix_path.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/environment/ament_prefix_path.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/environment/path.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/environment/path.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/local_setup.bash
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/local_setup.sh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/local_setup.zsh
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/local_setup.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/package.dsv
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/ament_index/resource_index/packages/wheeltec_slam_toolbox
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/cmake/wheeltec_slam_toolboxConfig.cmake
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/cmake/wheeltec_slam_toolboxConfig-version.cmake
+-- Installing: /home/smz/桌面/robot/install/wheeltec_slam_toolbox/share/wheeltec_slam_toolbox/package.xml

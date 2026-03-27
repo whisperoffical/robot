@@ -1,0 +1,2 @@
+Invoking command in '/home/smz/桌面/robot/build/web_video_server': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_web_video -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/web_video_server
+Invoked command in '/home/smz/桌面/robot/build/web_video_server' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_web_video -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/web_video_server

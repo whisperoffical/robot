@@ -1,0 +1,69 @@
+[0.145s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_rrt_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_rrt_msg -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_rrt_msg
+[0.286s] -- The C compiler identification is GNU 9.4.0
+[0.433s] -- The CXX compiler identification is GNU 9.4.0
+[0.437s] -- Check for working C compiler: /usr/bin/cc
+[0.600s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.600s] -- Detecting C compiler ABI info
+[0.769s] -- Detecting C compiler ABI info - done
+[0.783s] -- Detecting C compile features
+[0.783s] -- Detecting C compile features - done
+[0.786s] -- Check for working CXX compiler: /usr/bin/c++
+[0.975s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.976s] -- Detecting CXX compiler ABI info
+[1.159s] -- Detecting CXX compiler ABI info - done
+[1.177s] -- Detecting CXX compile features
+[1.177s] -- Detecting CXX compile features - done
+[1.180s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[1.183s] -- Found ament_cmake_core: 0.9.12 (/opt/ros/foxy/share/ament_cmake_core/cmake)
+[1.221s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.221s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.522s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.536s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.763s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.807s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.928s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.983s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[2.038s] -- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+[2.239s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[2.663s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.663s]   list index: 1 out of range (-1, 0)
+[2.663s] Call Stack (most recent call first):
+[2.663s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.663s] 
+[2.663s] 
+[2.663s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.664s]   list index: 1 out of range (-1, 0)
+[2.664s] Call Stack (most recent call first):
+[2.664s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.664s] 
+[2.664s] 
+[2.664s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.664s]   list index: 1 out of range (-1, 0)
+[2.664s] Call Stack (most recent call first):
+[2.664s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.664s] 
+[2.664s] 
+[2.665s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.665s]   list index: 1 out of range (-1, 0)
+[2.665s] Call Stack (most recent call first):
+[2.665s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.665s] 
+[2.665s] 
+[2.665s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.665s]   list index: 1 out of range (-1, 0)
+[2.665s] Call Stack (most recent call first):
+[2.665s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.665s] 
+[2.666s] 
+[2.720s] CMake Error at /opt/ros/foxy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake:67 (message):
+[2.720s]   Target dependency
+[2.721s]   '/robot/build/wheeltec_rrt_msg/rosidl_adapter/wheeltec_rrt_msg/action/ChangePosition.idl'
+[2.721s]   does not exist
+[2.721s] Call Stack (most recent call first):
+[2.721s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.721s]   /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.721s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.721s] 
+[2.721s] 
+[2.723s] -- Configuring incomplete, errors occurred!
+[2.724s] See also "/home/smz/桌面/robot/build/wheeltec_rrt_msg/CMakeFiles/CMakeOutput.log".

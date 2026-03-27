@@ -1,0 +1,36 @@
+[1.564s] Invoking command in '/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_keyboard': PYTHONPATH=/home/smz/桌面/robot/build/wheeltec_robot_keyboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wheeltec_robot_keyboard build --build-base /home/smz/桌面/robot/build/wheeltec_robot_keyboard/build install --record /home/smz/桌面/robot/build/wheeltec_robot_keyboard/install.log --install-scripts $base/lib/wheeltec_robot_keyboard --single-version-externally-managed install_data
+[2.315s] running egg_info
+[2.315s] creating ../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info
+[2.315s] writing ../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info/PKG-INFO
+[2.315s] writing dependency_links to ../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info/dependency_links.txt
+[2.315s] writing entry points to ../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info/entry_points.txt
+[2.315s] writing requirements to ../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info/requires.txt
+[2.315s] writing top-level names to ../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info/top_level.txt
+[2.315s] writing manifest file '../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info/SOURCES.txt'
+[2.315s] reading manifest file '../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info/SOURCES.txt'
+[2.315s] writing manifest file '../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info/SOURCES.txt'
+[2.315s] running build
+[2.315s] running build_py
+[2.316s] creating /home/smz/桌面/robot/build/wheeltec_robot_keyboard/build
+[2.316s] creating /home/smz/桌面/robot/build/wheeltec_robot_keyboard/build/lib
+[2.316s] creating /home/smz/桌面/robot/build/wheeltec_robot_keyboard/build/lib/wheeltec_robot_keyboard
+[2.316s] copying wheeltec_robot_keyboard/wheeltec_keyboard.py -> /home/smz/桌面/robot/build/wheeltec_robot_keyboard/build/lib/wheeltec_robot_keyboard
+[2.316s] copying wheeltec_robot_keyboard/__init__.py -> /home/smz/桌面/robot/build/wheeltec_robot_keyboard/build/lib/wheeltec_robot_keyboard
+[2.316s] running install
+[2.316s] running install_lib
+[2.316s] creating /home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages/wheeltec_robot_keyboard
+[2.316s] copying /home/smz/桌面/robot/build/wheeltec_robot_keyboard/build/lib/wheeltec_robot_keyboard/wheeltec_keyboard.py -> /home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages/wheeltec_robot_keyboard
+[2.316s] copying /home/smz/桌面/robot/build/wheeltec_robot_keyboard/build/lib/wheeltec_robot_keyboard/__init__.py -> /home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages/wheeltec_robot_keyboard
+[2.316s] byte-compiling /home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages/wheeltec_robot_keyboard/wheeltec_keyboard.py to wheeltec_keyboard.cpython-38.pyc
+[2.316s] byte-compiling /home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages/wheeltec_robot_keyboard/__init__.py to __init__.cpython-38.pyc
+[2.316s] running install_data
+[2.317s] creating /home/smz/桌面/robot/install/wheeltec_robot_keyboard/share/ament_index
+[2.317s] creating /home/smz/桌面/robot/install/wheeltec_robot_keyboard/share/ament_index/resource_index
+[2.317s] creating /home/smz/桌面/robot/install/wheeltec_robot_keyboard/share/ament_index/resource_index/packages
+[2.317s] copying resource/wheeltec_robot_keyboard -> /home/smz/桌面/robot/install/wheeltec_robot_keyboard/share/ament_index/resource_index/packages
+[2.317s] copying package.xml -> /home/smz/桌面/robot/install/wheeltec_robot_keyboard/share/wheeltec_robot_keyboard
+[2.317s] running install_egg_info
+[2.317s] Copying ../../build/wheeltec_robot_keyboard/wheeltec_robot_keyboard.egg-info to /home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages/wheeltec_robot_keyboard-2.0.1-py3.8.egg-info
+[2.317s] running install_scripts
+[2.317s] Installing wheeltec_keyboard script to /home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/wheeltec_robot_keyboard
+[2.317s] writing list of installed files to '/home/smz/桌面/robot/build/wheeltec_robot_keyboard/install.log'

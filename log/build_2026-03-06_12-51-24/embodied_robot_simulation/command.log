@@ -1,0 +1,4 @@
+Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+Invoked command in '/home/smz/桌面/robot/build/embodied_robot_simulation' returned '0': /usr/bin/cmake --build /home/smz/桌面/robot/build/embodied_robot_simulation -- -j16 -l16
+Invoking command in '/home/smz/桌面/robot/build/embodied_robot_simulation': /usr/bin/cmake --install /home/smz/桌面/robot/build/embodied_robot_simulation
+Invoked command in '/home/smz/桌面/robot/build/embodied_robot_simulation' returned '0': /usr/bin/cmake --install /home/smz/桌面/robot/build/embodied_robot_simulation

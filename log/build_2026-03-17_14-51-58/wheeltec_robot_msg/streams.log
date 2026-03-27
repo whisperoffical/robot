@@ -1,0 +1,44 @@
+[0.146s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_msg -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_robot_msg
+[0.272s] -- The C compiler identification is GNU 9.4.0
+[0.432s] -- The CXX compiler identification is GNU 9.4.0
+[0.445s] -- Check for working C compiler: /usr/bin/cc
+[0.642s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.642s] -- Detecting C compiler ABI info
+[0.828s] -- Detecting C compiler ABI info - done
+[0.841s] -- Detecting C compile features
+[0.841s] -- Detecting C compile features - done
+[0.845s] -- Check for working CXX compiler: /usr/bin/c++
+[1.039s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.041s] -- Detecting CXX compiler ABI info
+[1.294s] -- Detecting CXX compiler ABI info - done
+[1.310s] -- Detecting CXX compile features
+[1.311s] -- Detecting CXX compile features - done
+[1.318s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.369s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.372s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.699s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[1.703s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.712s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.913s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.977s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.109s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.150s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[2.235s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[2.463s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.463s]   list index: 1 out of range (-1, 0)
+[2.463s] Call Stack (most recent call first):
+[2.463s]   CMakeLists.txt:25 (rosidl_generate_interfaces)
+[2.465s] 
+[2.465s] 
+[2.482s] CMake Error at /opt/ros/foxy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake:67 (message):
+[2.483s]   Target dependency
+[2.483s]   '/robot/build/wheeltec_robot_msg/rosidl_adapter/wheeltec_robot_msg/msg/Data.idl'
+[2.483s]   does not exist
+[2.483s] Call Stack (most recent call first):
+[2.483s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.484s]   /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.484s]   CMakeLists.txt:25 (rosidl_generate_interfaces)
+[2.484s] 
+[2.484s] 
+[2.488s] -- Configuring incomplete, errors occurred!
+[2.488s] See also "/home/smz/桌面/robot/build/wheeltec_robot_msg/CMakeFiles/CMakeOutput.log".

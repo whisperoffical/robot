@@ -1,0 +1,6 @@
+[WARN] [1773806265.510105510] [gazebo_ros_ray_sensor]: missing <output_type>, defaults to sensor_msgs/PointCloud2
+[INFO] [1773806265.617051664] [gazebo_ros_diff_drive]: Wheel pair 1 separation set to [0.180000m]
+[INFO] [1773806265.617104056] [gazebo_ros_diff_drive]: Wheel pair 1 diameter set to [0.075000m]
+[INFO] [1773806265.618252480] [gazebo_ros_diff_drive]: Subscribed to [/cmd_vel]
+[INFO] [1773806265.619307298] [gazebo_ros_diff_drive]: Advertise odometry on [/odom]
+[INFO] [1773806265.620331100] [gazebo_ros_diff_drive]: Publishing odom transforms between [odom_combined] and [base_footprint]

@@ -1,0 +1,10 @@
+/home/smz/桌面/robot/build/serial/CMakeFiles/install/local.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/install.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/list_install_components.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/rebuild_cache.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/edit_cache.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/test.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/install/strip.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/serial.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/serial_uninstall.dir
+/home/smz/桌面/robot/build/serial/CMakeFiles/uninstall.dir

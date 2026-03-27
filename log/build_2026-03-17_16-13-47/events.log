@@ -1,0 +1,72 @@
+[0.000000] (-) TimerEvent: {}
+[0.000534] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.000735] (-) JobUnselected: {'identifier': 'astra_camera'}
+[0.000805] (-) JobUnselected: {'identifier': 'astra_camera_msgs'}
+[0.000912] (-) JobUnselected: {'identifier': 'embodied_robot_simulation'}
+[0.000955] (-) JobUnselected: {'identifier': 'ldlidar_sl_ros2'}
+[0.001001] (-) JobUnselected: {'identifier': 'ldlidar_stl_ros2'}
+[0.001054] (-) JobUnselected: {'identifier': 'lslidar_driver'}
+[0.001090] (-) JobUnselected: {'identifier': 'lslidar_msgs'}
+[0.001126] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.001225] (-) JobUnselected: {'identifier': 'serial'}
+[0.001269] (-) JobUnselected: {'identifier': 'slam_gmapping'}
+[0.001303] (-) JobUnselected: {'identifier': 'turn_on_wheeltec_robot'}
+[0.001419] (-) JobUnselected: {'identifier': 'usb_cam'}
+[0.001458] (-) JobUnselected: {'identifier': 'wheeltec_cartographer'}
+[0.001500] (-) JobUnselected: {'identifier': 'wheeltec_joy'}
+[0.001596] (-) JobUnselected: {'identifier': 'wheeltec_nav2'}
+[0.001639] (-) JobUnselected: {'identifier': 'wheeltec_robot_keyboard'}
+[0.001672] (-) JobUnselected: {'identifier': 'wheeltec_robot_msg'}
+[0.001708] (-) JobUnselected: {'identifier': 'wheeltec_robot_rrt'}
+[0.001925] (-) JobUnselected: {'identifier': 'wheeltec_robot_rtab'}
+[0.001994] (-) JobUnselected: {'identifier': 'wheeltec_rrt_msg'}
+[0.002039] (-) JobUnselected: {'identifier': 'wheeltec_slam_toolbox'}
+[0.002263] (wheeltec_robot_urdf) JobQueued: {'identifier': 'wheeltec_robot_urdf', 'dependencies': OrderedDict()}
+[0.002312] (wheeltec_robot_gazebo) JobQueued: {'identifier': 'wheeltec_robot_gazebo', 'dependencies': OrderedDict([('wheeltec_robot_urdf', '/home/smz/桌面/robot/install/wheeltec_robot_urdf')])}
+[0.002373] (wheeltec_robot_urdf) JobStarted: {'identifier': 'wheeltec_robot_urdf'}
+[0.011076] (wheeltec_robot_urdf) JobProgress: {'identifier': 'wheeltec_robot_urdf', 'progress': 'cmake'}
+[0.011614] (wheeltec_robot_urdf) Command: {'cmd': ['/usr/bin/cmake', '/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_urdf', '-DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_robot_urdf'], 'cwd': '/home/smz/桌面/robot/build/wheeltec_robot_urdf', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/smz'), ('CURSOR_EXTENSION_HOST_ROLE', 'agent-exec'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'smz'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","messagesFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760/nls.messages.json","corruptMarkerFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","_cacheRoot":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_resolvedLanguagePackCoreLocation":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760","_corruptedFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"}'), ('CI', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('SSH_AGENT_PID', '1772'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('HOME', '/home/smz'), ('CHROME_DESKTOP', 'cursor.desktop'), ('OLDPWD', '/home/smz/桌面/robot'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-5d0cf6d4-2.6.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CURSOR_WORKSPACE_LABEL', 'robot'), ('MANAGERPID', '1654'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '20348'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('LOGNAME', 'smz'), ('FORCE_COLOR', '0'), ('JOURNAL_STREAM', '8:49772'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'smz'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/pc:@/tmp/.ICE-unix/1846,unix/pc:/tmp/.ICE-unix/1846'), ('INVOCATION_ID', '7181efe0cd214ac4af5be6f4bccd8a43'), ('XDG_MENU_PREFIX', 'gnome-'), ('VSCODE_PROCESS_TITLE', 'extension-host (agent-exec) robot [1-3]'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('CURSOR_TRACE_ID', 'c9c9aa03a26441e0875b6e1b63f18194'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/smz/桌面/robot/build/wheeltec_robot_urdf'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/smz/.config/Cursor/CachedData/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COLCON', '1'), ('_ZO_DOCTOR', '0'), ('VSCODE_PID', '21555')]), 'shell': False}
+[0.099554] (-) TimerEvent: {}
+[0.102086] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[0.170536] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[0.175195] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[0.199721] (-) TimerEvent: {}
+[0.286697] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[0.288874] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299891] (-) TimerEvent: {}
+[0.400137] (-) TimerEvent: {}
+[0.411365] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.427974] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.428505] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.431854] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[0.500292] (-) TimerEvent: {}
+[0.539492] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[0.540356] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.600431] (-) TimerEvent: {}
+[0.653498] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.667976] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.668495] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.682964] (wheeltec_robot_urdf) StderrLine: {'line': b'CMake Error at CMakeLists.txt:18 (find_package):\n'}
+[0.683468] (wheeltec_robot_urdf) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[0.683662] (wheeltec_robot_urdf) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[0.683830] (wheeltec_robot_urdf) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[0.683996] (wheeltec_robot_urdf) StderrLine: {'line': b'\n'}
+[0.684174] (wheeltec_robot_urdf) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[0.684340] (wheeltec_robot_urdf) StderrLine: {'line': b'  any of the following names:\n'}
+[0.684507] (wheeltec_robot_urdf) StderrLine: {'line': b'\n'}
+[0.684713] (wheeltec_robot_urdf) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[0.684887] (wheeltec_robot_urdf) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[0.685050] (wheeltec_robot_urdf) StderrLine: {'line': b'\n'}
+[0.685212] (wheeltec_robot_urdf) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[0.685391] (wheeltec_robot_urdf) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[0.685557] (wheeltec_robot_urdf) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[0.685721] (wheeltec_robot_urdf) StderrLine: {'line': b'  has been installed.\n'}
+[0.685911] (wheeltec_robot_urdf) StderrLine: {'line': b'\n'}
+[0.686074] (wheeltec_robot_urdf) StderrLine: {'line': b'\n'}
+[0.686237] (wheeltec_robot_urdf) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.686407] (wheeltec_robot_urdf) StdoutLine: {'line': b'See also "/home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/build/wheeltec_robot_urdf/CMakeFiles/CMakeOutput.log".\n'}
+[0.687428] (wheeltec_robot_urdf) CommandEnded: {'returncode': 1}
+[0.700698] (-) TimerEvent: {}
+[0.721546] (wheeltec_robot_urdf) JobEnded: {'identifier': 'wheeltec_robot_urdf', 'rc': 1}
+[0.722989] (wheeltec_robot_gazebo) JobSkipped: {'identifier': 'wheeltec_robot_gazebo'}
+[0.723074] (-) EventReactorShutdown: {}

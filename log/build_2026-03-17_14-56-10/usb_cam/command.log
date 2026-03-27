@@ -1,0 +1,1 @@
+Invoking command in '/home/smz/桌面/robot/build/usb_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/usb_cam -- -j16 -l16

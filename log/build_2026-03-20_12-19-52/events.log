@@ -1,0 +1,373 @@
+[0.000000] (-) TimerEvent: {}
+[0.000145] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.000570] (-) JobUnselected: {'identifier': 'astra_camera'}
+[0.001238] (-) JobUnselected: {'identifier': 'astra_camera_msgs'}
+[0.001303] (-) JobUnselected: {'identifier': 'embodied_robot_simulation'}
+[0.001351] (-) JobUnselected: {'identifier': 'ldlidar_sl_ros2'}
+[0.001397] (-) JobUnselected: {'identifier': 'ldlidar_stl_ros2'}
+[0.001441] (-) JobUnselected: {'identifier': 'lslidar_driver'}
+[0.001485] (-) JobUnselected: {'identifier': 'lslidar_msgs'}
+[0.001529] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.001573] (-) JobUnselected: {'identifier': 'serial'}
+[0.001617] (-) JobUnselected: {'identifier': 'slam_gmapping'}
+[0.001661] (-) JobUnselected: {'identifier': 'turn_on_wheeltec_robot'}
+[0.001704] (-) JobUnselected: {'identifier': 'usb_cam'}
+[0.001747] (-) JobUnselected: {'identifier': 'wheeltec_cartographer'}
+[0.001789] (-) JobUnselected: {'identifier': 'wheeltec_joy'}
+[0.001832] (-) JobUnselected: {'identifier': 'wheeltec_nav2'}
+[0.001873] (-) JobUnselected: {'identifier': 'wheeltec_robot_keyboard'}
+[0.001915] (-) JobUnselected: {'identifier': 'wheeltec_robot_msg'}
+[0.001957] (-) JobUnselected: {'identifier': 'wheeltec_robot_rrt'}
+[0.002001] (-) JobUnselected: {'identifier': 'wheeltec_robot_rtab'}
+[0.002042] (-) JobUnselected: {'identifier': 'wheeltec_robot_urdf'}
+[0.002083] (-) JobUnselected: {'identifier': 'wheeltec_rrt_msg'}
+[0.002122] (-) JobUnselected: {'identifier': 'wheeltec_slam_toolbox'}
+[0.002168] (wheeltec_robot_gazebo) JobQueued: {'identifier': 'wheeltec_robot_gazebo', 'dependencies': OrderedDict([('wheeltec_nav2', '/home/smz/桌面/robot/install/wheeltec_nav2'), ('wheeltec_robot_urdf', '/home/smz/桌面/robot/install/wheeltec_robot_urdf')])}
+[0.002250] (wheeltec_robot_gazebo) JobStarted: {'identifier': 'wheeltec_robot_gazebo'}
+[0.021756] (wheeltec_robot_gazebo) JobProgress: {'identifier': 'wheeltec_robot_gazebo', 'progress': 'cmake'}
+[0.022609] (wheeltec_robot_gazebo) JobProgress: {'identifier': 'wheeltec_robot_gazebo', 'progress': 'build'}
+[0.023842] (wheeltec_robot_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/smz/桌面/robot/build/wheeltec_robot_gazebo', '--', '-j16', '-l16'], 'cwd': '/home/smz/桌面/robot/build/wheeltec_robot_gazebo', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/smz'), ('CURSOR_EXTENSION_HOST_ROLE', 'user'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'smz'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","messagesFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760/nls.messages.json","corruptMarkerFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","_cacheRoot":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_resolvedLanguagePackCoreLocation":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760","_corruptedFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('SSH_AGENT_PID', '1799'), ('XDG_SESSION_TYPE', 'x11'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/smz/桌面/robot/install/usb_cam/lib:/home/smz/桌面/robot/install/serial/lib:/home/smz/桌面/robot/install/openslam_gmapping/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/smz'), ('CHROME_DESKTOP', 'cursor.desktop'), ('OLDPWD', '/home/smz/桌面/robot'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-5d0cf6d4-2.6.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('CURSOR_WORKSPACE_LABEL', 'robot'), ('MANAGERPID', '1678'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4045'), ('NODE_TLS_REJECT_UNAUTHORIZED', '0'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/smz/桌面/robot/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'smz'), ('JOURNAL_STREAM', '8:49636'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'smz'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/smz/.codex/tmp/arg0/codex-arg0M3SuqI:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/smz/.cursor/extensions/openai.chatgpt-26.313.41514-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/pc:@/tmp/.ICE-unix/1873,unix/pc:/tmp/.ICE-unix/1873'), ('INVOCATION_ID', '27327aa30f85497e82a52d7405dc47d1'), ('XDG_MENU_PREFIX', 'gnome-'), ('VSCODE_PROCESS_TITLE', 'extension-host (user) robot [1-1]'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('CURSOR_SPAWNED_BY_EXTENSION_ID', 'openai.chatgpt'), ('CURSOR_TRACE_ID', '265b0fb1f529495695ef5a1d9f88eb33'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_joy:/home/smz/桌面/robot/install/wheeltec_cartographer:/home/smz/桌面/robot/install/usb_cam:/home/smz/桌面/robot/install/serial:/home/smz/桌面/robot/install/openslam_gmapping:/home/smz/桌面/robot/install/ldlidar_stl_ros2:/home/smz/桌面/robot/install/ldlidar_sl_ros2:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy'), ('ROSCONSOLE_FORMAT', '[${severity}] [${time}] ${node}: ${message}'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019cff06-90de-70a1-9ded-8cd829b25802'), ('CURSOR_SPAWN_CHAIN', 'openai.chatgpt'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/smz/桌面/robot/build/wheeltec_robot_gazebo'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/smz/.config/Cursor/CachedData/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_joy:/home/smz/桌面/robot/install/wheeltec_cartographer:/home/smz/桌面/robot/install/usb_cam:/home/smz/桌面/robot/install/serial:/home/smz/桌面/robot/install/openslam_gmapping:/home/smz/桌面/robot/install/ldlidar_stl_ros2:/home/smz/桌面/robot/install/ldlidar_sl_ros2:/home/smz/桌面/robot/install/embodied_robot_simulation:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/opt/ros/foxy'), ('VSCODE_PID', '4045')]), 'shell': False}
+[0.099456] (-) TimerEvent: {}
+[0.199782] (-) TimerEvent: {}
+[0.300010] (-) TimerEvent: {}
+[0.400310] (-) TimerEvent: {}
+[0.500711] (-) TimerEvent: {}
+[0.601069] (-) TimerEvent: {}
+[0.701332] (-) TimerEvent: {}
+[0.801577] (-) TimerEvent: {}
+[0.901872] (-) TimerEvent: {}
+[1.002194] (-) TimerEvent: {}
+[1.102462] (-) TimerEvent: {}
+[1.202752] (-) TimerEvent: {}
+[1.303043] (-) TimerEvent: {}
+[1.403264] (-) TimerEvent: {}
+[1.503470] (-) TimerEvent: {}
+[1.603788] (-) TimerEvent: {}
+[1.704109] (-) TimerEvent: {}
+[1.804331] (-) TimerEvent: {}
+[1.904644] (-) TimerEvent: {}
+[2.005076] (-) TimerEvent: {}
+[2.105453] (-) TimerEvent: {}
+[2.205725] (-) TimerEvent: {}
+[2.306061] (-) TimerEvent: {}
+[2.406389] (-) TimerEvent: {}
+[2.506739] (-) TimerEvent: {}
+[2.607072] (-) TimerEvent: {}
+[2.707409] (-) TimerEvent: {}
+[2.807755] (-) TimerEvent: {}
+[2.908003] (-) TimerEvent: {}
+[3.008361] (-) TimerEvent: {}
+[3.108724] (-) TimerEvent: {}
+[3.209008] (-) TimerEvent: {}
+[3.309252] (-) TimerEvent: {}
+[3.409583] (-) TimerEvent: {}
+[3.509922] (-) TimerEvent: {}
+[3.610204] (-) TimerEvent: {}
+[3.710504] (-) TimerEvent: {}
+[3.810835] (-) TimerEvent: {}
+[3.911177] (-) TimerEvent: {}
+[4.011438] (-) TimerEvent: {}
+[4.111703] (-) TimerEvent: {}
+[4.212049] (-) TimerEvent: {}
+[4.312425] (-) TimerEvent: {}
+[4.412781] (-) TimerEvent: {}
+[4.513276] (-) TimerEvent: {}
+[4.613649] (-) TimerEvent: {}
+[4.713890] (-) TimerEvent: {}
+[4.814139] (-) TimerEvent: {}
+[4.914441] (-) TimerEvent: {}
+[5.014807] (-) TimerEvent: {}
+[5.115166] (-) TimerEvent: {}
+[5.215445] (-) TimerEvent: {}
+[5.315768] (-) TimerEvent: {}
+[5.416114] (-) TimerEvent: {}
+[5.516382] (-) TimerEvent: {}
+[5.616616] (-) TimerEvent: {}
+[5.716849] (-) TimerEvent: {}
+[5.817223] (-) TimerEvent: {}
+[5.917544] (-) TimerEvent: {}
+[6.017913] (-) TimerEvent: {}
+[6.118280] (-) TimerEvent: {}
+[6.218596] (-) TimerEvent: {}
+[6.318881] (-) TimerEvent: {}
+[6.419217] (-) TimerEvent: {}
+[6.519540] (-) TimerEvent: {}
+[6.619894] (-) TimerEvent: {}
+[6.720263] (-) TimerEvent: {}
+[6.820619] (-) TimerEvent: {}
+[6.920947] (-) TimerEvent: {}
+[7.021218] (-) TimerEvent: {}
+[7.121528] (-) TimerEvent: {}
+[7.221844] (-) TimerEvent: {}
+[7.322188] (-) TimerEvent: {}
+[7.422472] (-) TimerEvent: {}
+[7.522812] (-) TimerEvent: {}
+[7.623138] (-) TimerEvent: {}
+[7.723496] (-) TimerEvent: {}
+[7.823865] (-) TimerEvent: {}
+[7.924231] (-) TimerEvent: {}
+[8.024518] (-) TimerEvent: {}
+[8.124823] (-) TimerEvent: {}
+[8.225224] (-) TimerEvent: {}
+[8.325701] (-) TimerEvent: {}
+[8.426059] (-) TimerEvent: {}
+[8.526318] (-) TimerEvent: {}
+[8.626580] (-) TimerEvent: {}
+[8.726925] (-) TimerEvent: {}
+[8.827198] (-) TimerEvent: {}
+[8.927425] (-) TimerEvent: {}
+[9.027734] (-) TimerEvent: {}
+[9.128121] (-) TimerEvent: {}
+[9.228331] (-) TimerEvent: {}
+[9.328633] (-) TimerEvent: {}
+[9.429074] (-) TimerEvent: {}
+[9.529407] (-) TimerEvent: {}
+[9.629631] (-) TimerEvent: {}
+[9.729844] (-) TimerEvent: {}
+[9.830147] (-) TimerEvent: {}
+[9.930537] (-) TimerEvent: {}
+[10.030781] (-) TimerEvent: {}
+[10.131137] (-) TimerEvent: {}
+[10.231467] (-) TimerEvent: {}
+[10.331719] (-) TimerEvent: {}
+[10.431951] (-) TimerEvent: {}
+[10.532213] (-) TimerEvent: {}
+[10.632579] (-) TimerEvent: {}
+[10.732859] (-) TimerEvent: {}
+[10.833137] (-) TimerEvent: {}
+[10.933504] (-) TimerEvent: {}
+[11.033851] (-) TimerEvent: {}
+[11.134144] (-) TimerEvent: {}
+[11.234428] (-) TimerEvent: {}
+[11.334791] (-) TimerEvent: {}
+[11.435059] (-) TimerEvent: {}
+[11.535317] (-) TimerEvent: {}
+[11.635627] (-) TimerEvent: {}
+[11.735991] (-) TimerEvent: {}
+[11.836295] (-) TimerEvent: {}
+[11.936599] (-) TimerEvent: {}
+[12.036892] (-) TimerEvent: {}
+[12.137288] (-) TimerEvent: {}
+[12.237676] (-) TimerEvent: {}
+[12.338029] (-) TimerEvent: {}
+[12.438380] (-) TimerEvent: {}
+[12.538649] (-) TimerEvent: {}
+[12.638901] (-) TimerEvent: {}
+[12.739220] (-) TimerEvent: {}
+[12.839559] (-) TimerEvent: {}
+[12.939835] (-) TimerEvent: {}
+[13.040057] (-) TimerEvent: {}
+[13.140328] (-) TimerEvent: {}
+[13.240599] (-) TimerEvent: {}
+[13.340956] (-) TimerEvent: {}
+[13.441219] (-) TimerEvent: {}
+[13.541467] (-) TimerEvent: {}
+[13.641726] (-) TimerEvent: {}
+[13.742021] (-) TimerEvent: {}
+[13.842342] (-) TimerEvent: {}
+[13.942646] (-) TimerEvent: {}
+[14.042923] (-) TimerEvent: {}
+[14.143204] (-) TimerEvent: {}
+[14.243545] (-) TimerEvent: {}
+[14.343900] (-) TimerEvent: {}
+[14.444170] (-) TimerEvent: {}
+[14.544464] (-) TimerEvent: {}
+[14.644830] (-) TimerEvent: {}
+[14.745185] (-) TimerEvent: {}
+[14.845478] (-) TimerEvent: {}
+[14.945792] (-) TimerEvent: {}
+[15.046092] (-) TimerEvent: {}
+[15.146345] (-) TimerEvent: {}
+[15.246563] (-) TimerEvent: {}
+[15.346905] (-) TimerEvent: {}
+[15.447269] (-) TimerEvent: {}
+[15.547529] (-) TimerEvent: {}
+[15.647818] (-) TimerEvent: {}
+[15.748069] (-) TimerEvent: {}
+[15.848297] (-) TimerEvent: {}
+[15.948523] (-) TimerEvent: {}
+[16.048789] (-) TimerEvent: {}
+[16.149103] (-) TimerEvent: {}
+[16.249373] (-) TimerEvent: {}
+[16.349604] (-) TimerEvent: {}
+[16.449848] (-) TimerEvent: {}
+[16.550070] (-) TimerEvent: {}
+[16.650280] (-) TimerEvent: {}
+[16.750518] (-) TimerEvent: {}
+[16.850771] (-) TimerEvent: {}
+[16.951005] (-) TimerEvent: {}
+[17.051268] (-) TimerEvent: {}
+[17.151547] (-) TimerEvent: {}
+[17.251810] (-) TimerEvent: {}
+[17.352047] (-) TimerEvent: {}
+[17.452277] (-) TimerEvent: {}
+[17.552510] (-) TimerEvent: {}
+[17.652745] (-) TimerEvent: {}
+[17.753008] (-) TimerEvent: {}
+[17.853241] (-) TimerEvent: {}
+[17.953462] (-) TimerEvent: {}
+[18.053691] (-) TimerEvent: {}
+[18.153916] (-) TimerEvent: {}
+[18.254152] (-) TimerEvent: {}
+[18.354397] (-) TimerEvent: {}
+[18.454622] (-) TimerEvent: {}
+[18.554850] (-) TimerEvent: {}
+[18.655190] (-) TimerEvent: {}
+[18.755520] (-) TimerEvent: {}
+[18.855785] (-) TimerEvent: {}
+[18.956062] (-) TimerEvent: {}
+[19.056306] (-) TimerEvent: {}
+[19.156576] (-) TimerEvent: {}
+[19.256938] (-) TimerEvent: {}
+[19.357186] (-) TimerEvent: {}
+[19.457456] (-) TimerEvent: {}
+[19.557824] (-) TimerEvent: {}
+[19.658182] (-) TimerEvent: {}
+[19.758487] (-) TimerEvent: {}
+[19.858755] (-) TimerEvent: {}
+[19.958997] (-) TimerEvent: {}
+[20.059247] (-) TimerEvent: {}
+[20.159500] (-) TimerEvent: {}
+[20.259822] (-) TimerEvent: {}
+[20.360140] (-) TimerEvent: {}
+[20.460393] (-) TimerEvent: {}
+[20.560636] (-) TimerEvent: {}
+[20.660876] (-) TimerEvent: {}
+[20.761150] (-) TimerEvent: {}
+[20.861404] (-) TimerEvent: {}
+[20.961674] (-) TimerEvent: {}
+[21.061998] (-) TimerEvent: {}
+[21.162279] (-) TimerEvent: {}
+[21.262575] (-) TimerEvent: {}
+[21.362872] (-) TimerEvent: {}
+[21.463148] (-) TimerEvent: {}
+[21.563419] (-) TimerEvent: {}
+[21.663725] (-) TimerEvent: {}
+[21.764054] (-) TimerEvent: {}
+[21.864342] (-) TimerEvent: {}
+[21.964735] (-) TimerEvent: {}
+[22.065137] (-) TimerEvent: {}
+[22.165456] (-) TimerEvent: {}
+[22.265744] (-) TimerEvent: {}
+[22.365986] (-) TimerEvent: {}
+[22.466209] (-) TimerEvent: {}
+[22.566477] (-) TimerEvent: {}
+[22.666744] (-) TimerEvent: {}
+[22.766975] (-) TimerEvent: {}
+[22.867200] (-) TimerEvent: {}
+[22.967439] (-) TimerEvent: {}
+[23.067675] (-) TimerEvent: {}
+[23.167916] (-) TimerEvent: {}
+[23.268162] (-) TimerEvent: {}
+[23.368436] (-) TimerEvent: {}
+[23.468692] (-) TimerEvent: {}
+[23.568944] (-) TimerEvent: {}
+[23.669171] (-) TimerEvent: {}
+[23.769386] (-) TimerEvent: {}
+[23.869635] (-) TimerEvent: {}
+[23.969910] (-) TimerEvent: {}
+[24.070200] (-) TimerEvent: {}
+[24.170496] (-) TimerEvent: {}
+[24.270729] (-) TimerEvent: {}
+[24.370923] (-) TimerEvent: {}
+[24.471136] (-) TimerEvent: {}
+[24.571349] (-) TimerEvent: {}
+[24.671592] (-) TimerEvent: {}
+[24.771862] (-) TimerEvent: {}
+[24.872106] (-) TimerEvent: {}
+[24.972345] (-) TimerEvent: {}
+[25.072590] (-) TimerEvent: {}
+[25.172873] (-) TimerEvent: {}
+[25.273194] (-) TimerEvent: {}
+[25.373432] (-) TimerEvent: {}
+[25.473704] (-) TimerEvent: {}
+[25.573968] (-) TimerEvent: {}
+[25.674199] (-) TimerEvent: {}
+[25.774473] (-) TimerEvent: {}
+[25.874745] (-) TimerEvent: {}
+[25.975002] (-) TimerEvent: {}
+[26.075194] (-) TimerEvent: {}
+[26.175436] (-) TimerEvent: {}
+[26.275667] (-) TimerEvent: {}
+[26.375955] (-) TimerEvent: {}
+[26.476313] (-) TimerEvent: {}
+[26.576585] (-) TimerEvent: {}
+[26.676895] (-) TimerEvent: {}
+[26.777300] (-) TimerEvent: {}
+[26.877541] (-) TimerEvent: {}
+[26.977744] (-) TimerEvent: {}
+[27.078009] (-) TimerEvent: {}
+[27.178304] (-) TimerEvent: {}
+[27.278619] (-) TimerEvent: {}
+[27.378892] (-) TimerEvent: {}
+[27.479179] (-) TimerEvent: {}
+[27.579513] (-) TimerEvent: {}
+[27.679771] (-) TimerEvent: {}
+[27.780039] (-) TimerEvent: {}
+[27.880316] (-) TimerEvent: {}
+[27.980610] (-) TimerEvent: {}
+[28.080887] (-) TimerEvent: {}
+[28.181205] (-) TimerEvent: {}
+[28.281500] (-) TimerEvent: {}
+[28.381885] (-) TimerEvent: {}
+[28.482165] (-) TimerEvent: {}
+[28.582456] (-) TimerEvent: {}
+[28.682748] (-) TimerEvent: {}
+[28.782998] (-) TimerEvent: {}
+[28.883244] (-) TimerEvent: {}
+[28.983530] (-) TimerEvent: {}
+[29.083850] (-) TimerEvent: {}
+[29.184117] (-) TimerEvent: {}
+[29.284367] (-) TimerEvent: {}
+[29.384606] (-) TimerEvent: {}
+[29.484952] (-) TimerEvent: {}
+[29.585203] (-) TimerEvent: {}
+[29.685445] (-) TimerEvent: {}
+[29.785726] (-) TimerEvent: {}
+[29.886067] (-) TimerEvent: {}
+[29.986334] (-) TimerEvent: {}
+[30.031938] (wheeltec_robot_gazebo) CommandEnded: {'returncode': 0}
+[30.035871] (wheeltec_robot_gazebo) JobProgress: {'identifier': 'wheeltec_robot_gazebo', 'progress': 'install'}
+[30.059697] (wheeltec_robot_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/smz/桌面/robot/build/wheeltec_robot_gazebo'], 'cwd': '/home/smz/桌面/robot/build/wheeltec_robot_gazebo', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/smz'), ('CURSOR_EXTENSION_HOST_ROLE', 'user'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://127.0.0.1:7890'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'smz'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","messagesFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760/nls.messages.json","corruptMarkerFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/tcf.json","_cacheRoot":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn","_resolvedLanguagePackCoreLocation":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760","_corruptedFile":"/home/smz/.config/Cursor/clp/3bfb7f1471a52e527cfc1587dd57c7c1.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('SSH_AGENT_PID', '1799'), ('XDG_SESSION_TYPE', 'x11'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/smz/桌面/robot/install/usb_cam/lib:/home/smz/桌面/robot/install/serial/lib:/home/smz/桌面/robot/install/openslam_gmapping/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/smz'), ('CHROME_DESKTOP', 'cursor.desktop'), ('OLDPWD', '/home/smz/桌面/robot'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-5d0cf6d4-2.6.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('CURSOR_WORKSPACE_LABEL', 'robot'), ('MANAGERPID', '1678'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4045'), ('NODE_TLS_REJECT_UNAUTHORIZED', '0'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/smz/桌面/robot/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'smz'), ('JOURNAL_STREAM', '8:49636'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'smz'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/smz/.codex/tmp/arg0/codex-arg0M3SuqI:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/smz/.cursor/extensions/openai.chatgpt-26.313.41514-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/pc:@/tmp/.ICE-unix/1873,unix/pc:/tmp/.ICE-unix/1873'), ('INVOCATION_ID', '27327aa30f85497e82a52d7405dc47d1'), ('XDG_MENU_PREFIX', 'gnome-'), ('VSCODE_PROCESS_TITLE', 'extension-host (user) robot [1-1]'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('CURSOR_SPAWNED_BY_EXTENSION_ID', 'openai.chatgpt'), ('CURSOR_TRACE_ID', '265b0fb1f529495695ef5a1d9f88eb33'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_joy:/home/smz/桌面/robot/install/wheeltec_cartographer:/home/smz/桌面/robot/install/usb_cam:/home/smz/桌面/robot/install/serial:/home/smz/桌面/robot/install/openslam_gmapping:/home/smz/桌面/robot/install/ldlidar_stl_ros2:/home/smz/桌面/robot/install/ldlidar_sl_ros2:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy'), ('ROSCONSOLE_FORMAT', '[${severity}] [${time}] ${node}: ${message}'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019cff06-90de-70a1-9ded-8cd829b25802'), ('CURSOR_SPAWN_CHAIN', 'openai.chatgpt'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/smz/桌面/robot/build/wheeltec_robot_gazebo'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/smz/.config/Cursor/CachedData/b29eb4ee5f9f6d1cb2afbc09070198d3ea6ad760'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/smz/桌面/robot/install/wheeltec_robot_keyboard/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/smz/桌面/robot/install/wheeltec_robot_urdf:/home/smz/桌面/robot/install/wheeltec_nav2:/home/smz/桌面/robot/install/wheeltec_slam_toolbox:/home/smz/桌面/robot/install/wheeltec_robot_gazebo:/home/smz/桌面/robot/install/wheeltec_joy:/home/smz/桌面/robot/install/wheeltec_cartographer:/home/smz/桌面/robot/install/usb_cam:/home/smz/桌面/robot/install/serial:/home/smz/桌面/robot/install/openslam_gmapping:/home/smz/桌面/robot/install/ldlidar_stl_ros2:/home/smz/桌面/robot/install/ldlidar_sl_ros2:/home/smz/桌面/robot/install/embodied_robot_simulation:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/opt/ros/foxy'), ('VSCODE_PID', '4045')]), 'shell': False}
+[30.076504] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[30.077758] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch\n'}
+[30.078277] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/__pycache__\n'}
+[30.078448] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/__pycache__/malt_task_workflow.launch.cpython-38.pyc\n'}
+[30.078616] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/__pycache__/nav2_slam_sim.launch.cpython-38.pyc\n'}
+[30.078781] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Installing: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/__pycache__/malt_gazebo_bringup.launch.cpython-38.pyc\n'}
+[30.078947] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/malt_gazebo_bringup.launch.py\n'}
+[30.079112] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/malt_task_workflow.launch.py\n'}
+[30.079270] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/launch/nav2_slam_sim.launch.py\n'}
+[30.079426] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/worlds\n'}
+[30.079607] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/worlds/malt_brewery.world\n'}
+[30.081170] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf\n'}
+[30.081579] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_mec_moveit_six_gazebo.urdf\n'}
+[30.081943] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_mec_moveit_six.urdf\n'}
+[30.082253] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_mec_moveit_six_gazebo_light.urdf\n'}
+[30.082799] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_4wd_gazebo.urdf.xacro\n'}
+[30.083007] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/urdf/mini_4wd_gazebo.urdf\n'}
+[30.083220] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/config\n'}
+[30.083573] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/config/slam_toolbox_malt_async.yaml\n'}
+[30.083945] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/filter_system_mock.py\n'}
+[30.084245] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/align_controller.py\n'}
+[30.084532] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/malt_task_state_machine.py\n'}
+[30.085215] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/lib/wheeltec_robot_gazebo/manual_keydrive.py\n'}
+[30.085663] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/package_run_dependencies/wheeltec_robot_gazebo\n'}
+[30.085965] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/parent_prefix_path/wheeltec_robot_gazebo\n'}
+[30.086188] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/ament_prefix_path.sh\n'}
+[30.086394] (-) TimerEvent: {}
+[30.086446] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/ament_prefix_path.dsv\n'}
+[30.086610] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/path.sh\n'}
+[30.086769] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/environment/path.dsv\n'}
+[30.086927] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.bash\n'}
+[30.087675] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.sh\n'}
+[30.087900] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.zsh\n'}
+[30.088059] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/local_setup.dsv\n'}
+[30.088211] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Installing: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.dsv\n'}
+[30.088820] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/ament_index/resource_index/packages/wheeltec_robot_gazebo\n'}
+[30.089384] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/cmake/wheeltec_robot_gazeboConfig.cmake\n'}
+[30.089583] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/cmake/wheeltec_robot_gazeboConfig-version.cmake\n'}
+[30.089768] (wheeltec_robot_gazebo) StdoutLine: {'line': b'-- Up-to-date: /home/smz/\xe6\xa1\x8c\xe9\x9d\xa2/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/package.xml\n'}
+[30.089921] (wheeltec_robot_gazebo) CommandEnded: {'returncode': 0}
+[30.109506] (wheeltec_robot_gazebo) JobEnded: {'identifier': 'wheeltec_robot_gazebo', 'rc': 0}
+[30.110140] (-) EventReactorShutdown: {}

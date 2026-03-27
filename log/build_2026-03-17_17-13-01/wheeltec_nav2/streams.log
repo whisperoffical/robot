@@ -1,0 +1,23 @@
+[0.033s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_nav2 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_nav2
+[0.052s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.074s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.269s] CMake Error at CMakeLists.txt:20 (find_package):
+[0.270s]   By not providing "Findnav2_bringup.cmake" in CMAKE_MODULE_PATH this project
+[0.270s]   has asked CMake to find a package configuration file provided by
+[0.270s]   "nav2_bringup", but CMake did not find one.
+[0.270s] 
+[0.270s]   Could not find a package configuration file provided by "nav2_bringup" with
+[0.270s]   any of the following names:
+[0.271s] 
+[0.271s]     nav2_bringupConfig.cmake
+[0.271s]     nav2_bringup-config.cmake
+[0.271s] 
+[0.271s]   Add the installation prefix of "nav2_bringup" to CMAKE_PREFIX_PATH or set
+[0.271s]   "nav2_bringup_DIR" to a directory containing one of the above files.  If
+[0.271s]   "nav2_bringup" provides a separate development package or SDK, be sure it
+[0.272s]   has been installed.
+[0.272s] 
+[0.272s] 
+[0.272s] -- Configuring incomplete, errors occurred!
+[0.272s] See also "/home/smz/桌面/robot/build/wheeltec_nav2/CMakeFiles/CMakeOutput.log".
+[0.273s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_nav2' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_nav2 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_nav2

@@ -1,0 +1,2 @@
+[INFO] [1773806206.414454378] [discharge_port_tf]: Spinning until killed publishing transform from 'odom_combined' to 'discharge_port_frame'
+[INFO] [1773806230.590823012] [rclcpp]: signal_handler(signal_value=2)

@@ -1,0 +1,13 @@
+1773806206.0632355 [INFO] [launch]: All log files can be found below /home/smz/桌面/robot/.ros/log/2026-03-18-11-56-46-058177-pc-11032
+1773806206.0635588 [INFO] [launch]: Default logging verbosity is set to INFO
+1773806206.3691216 [INFO] [gzserver-1]: process started with pid [11034]
+1773806206.3694267 [INFO] [robot_state_publisher-2]: process started with pid [11036]
+1773806206.3696449 [INFO] [spawn_entity.py-3]: process started with pid [11038]
+1773806206.3698051 [INFO] [static_transform_publisher-4]: process started with pid [11041]
+1773806206.3699524 [INFO] [filter_system_mock.py-5]: process started with pid [11043]
+1773806207.8684330 [INFO] [spawn_entity.py-3]: process has finished cleanly [pid 11038]
+1773806230.5911856 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1773806230.6027896 [INFO] [robot_state_publisher-2]: process has finished cleanly [pid 11036]
+1773806230.6030610 [INFO] [static_transform_publisher-4]: process has finished cleanly [pid 11041]
+1773806230.6298485 [INFO] [filter_system_mock.py-5]: process has finished cleanly [pid 11043]
+1773806230.6923711 [ERROR] [gzserver-1]: process has died [pid 11034, exit code -2, cmd 'gzserver /home/smz/桌面/robot/install/wheeltec_robot_gazebo/share/wheeltec_robot_gazebo/worlds/malt_brewery.world                                                                      -s libgazebo_ros_init.so   -s libgazebo_ros_factory.so   -s libgazebo_ros_force_system.so       '].

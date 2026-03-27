@@ -1,0 +1,1 @@
+/home/smz/桌面/robot/src/embodied_robot_simulation/launch/simulation.launch.py

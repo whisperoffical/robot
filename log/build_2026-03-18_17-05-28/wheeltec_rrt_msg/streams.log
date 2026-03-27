@@ -1,0 +1,53 @@
+[0.177s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_rrt_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smz/桌面/robot/install/wheeltec_robot_keyboard:/home/smz/桌面/robot/install/embodied_robot_simulation:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_rrt_msg -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_rrt_msg
+[0.331s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[0.331s] -- Found ament_cmake_core: 0.9.12 (/opt/ros/foxy/share/ament_cmake_core/cmake)
+[0.331s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.331s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.494s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.499s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.712s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.717s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[0.794s] -- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+[0.927s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[1.230s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.230s]   list index: 1 out of range (-1, 0)
+[1.230s] Call Stack (most recent call first):
+[1.230s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[1.230s] 
+[1.230s] 
+[1.230s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.230s]   list index: 1 out of range (-1, 0)
+[1.230s] Call Stack (most recent call first):
+[1.230s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[1.230s] 
+[1.230s] 
+[1.231s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.231s]   list index: 1 out of range (-1, 0)
+[1.231s] Call Stack (most recent call first):
+[1.231s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[1.231s] 
+[1.231s] 
+[1.231s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.231s]   list index: 1 out of range (-1, 0)
+[1.231s] Call Stack (most recent call first):
+[1.231s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[1.231s] 
+[1.231s] 
+[1.232s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[1.232s]   list index: 1 out of range (-1, 0)
+[1.232s] Call Stack (most recent call first):
+[1.232s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[1.232s] 
+[1.232s] 
+[1.268s] CMake Error at /opt/ros/foxy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake:67 (message):
+[1.269s]   Target dependency
+[1.269s]   '/robot/build/wheeltec_rrt_msg/rosidl_adapter/wheeltec_rrt_msg/action/ChangePosition.idl'
+[1.269s]   does not exist
+[1.269s] Call Stack (most recent call first):
+[1.269s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.269s]   /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.269s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[1.270s] 
+[1.270s] 
+[1.270s] -- Configuring incomplete, errors occurred!
+[1.270s] See also "/home/smz/桌面/robot/build/wheeltec_rrt_msg/CMakeFiles/CMakeOutput.log".

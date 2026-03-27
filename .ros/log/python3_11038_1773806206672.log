@@ -1,0 +1,7 @@
+[INFO] [1773806206.720476268] [spawn_entity]: Spawn Entity started
+[INFO] [1773806206.720823993] [spawn_entity]: Loading entity published on topic robot_description
+[INFO] [1773806206.722475389] [spawn_entity]: Waiting for entity xml on robot_description
+[INFO] [1773806206.735926247] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[INFO] [1773806206.736608917] [spawn_entity]: Waiting for service /spawn_entity
+[INFO] [1773806207.497948345] [spawn_entity]: Calling service /spawn_entity
+[INFO] [1773806207.811421422] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [wheeltec_robot]

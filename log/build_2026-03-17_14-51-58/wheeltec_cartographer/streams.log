@@ -1,0 +1,29 @@
+[0.134s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_cartographer
+[2.235s] -- The C compiler identification is GNU 9.4.0
+[2.235s] -- The CXX compiler identification is GNU 9.4.0
+[2.235s] -- Check for working C compiler: /usr/bin/cc
+[2.235s] -- Check for working C compiler: /usr/bin/cc -- works
+[2.235s] -- Detecting C compiler ABI info
+[2.235s] -- Detecting C compiler ABI info - done
+[2.236s] -- Detecting C compile features
+[2.246s] -- Detecting C compile features - done
+[2.247s] -- Check for working CXX compiler: /usr/bin/c++
+[2.247s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[2.247s] -- Detecting CXX compiler ABI info
+[2.247s] -- Detecting CXX compiler ABI info - done
+[2.247s] -- Detecting CXX compile features
+[2.247s] -- Detecting CXX compile features - done
+[2.247s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[2.248s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[2.248s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.248s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[2.248s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.248s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.248s] -- Added test 'lint_cmake' to check CMake code style
+[2.248s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[2.248s] -- Added test 'xmllint' to check XML markup files
+[2.248s] -- Configuring done
+[2.248s] -- Generating done
+[2.248s] -- Build files have been written to: /home/smz/桌面/robot/build/wheeltec_cartographer
+[2.254s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_slam/wheeltec_cartographer -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_cartographer
+[2.255s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_cartographer -- -j16 -l16

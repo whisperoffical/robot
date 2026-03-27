@@ -1,0 +1,135 @@
+[0.161s] Invoking command in '/home/smz/桌面/robot/build/usb_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/usb_cam -- -j16 -l16
+[0.840s] [35m[1mScanning dependencies of target usb_cam[0m
+[0.840s] [35m[1mScanning dependencies of target usb_cam_node_exe[0m
+[0.840s] [ 16%] [32mBuilding CXX object CMakeFiles/usb_cam.dir/src/usb_cam.cpp.o[0m
+[0.840s] [ 33%] [32mBuilding CXX object CMakeFiles/usb_cam_node_exe.dir/rclcpp_components/node_main_usb_cam_node_exe.cpp.o[0m
+[2.643s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:[m[K In member function ‘[01m[Kint usb_cam::UsbCam::init_mjpeg_decoder(int, int)[m[K’:
+[2.643s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:75:24:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid avcodec_register_all()[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.644s]    75 |   avcodec_register_all([01;35m[K)[m[K;
+[2.644s]       |                        [01;35m[K^[m[K
+[2.644s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.644s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.644s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:4159:6:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.644s]  4159 | void [01;36m[Kavcodec_register_all[m[K(void);
+[2.644s]       |      [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[2.645s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:75:24:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid avcodec_register_all()[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.645s]    75 |   avcodec_register_all([01;35m[K)[m[K;
+[2.645s]       |                        [01;35m[K^[m[K
+[2.645s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.646s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.646s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:4159:6:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.646s]  4159 | void [01;36m[Kavcodec_register_all[m[K(void);
+[2.646s]       |      [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[2.646s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:93:93:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_alloc(AVPicture*, AVPixelFormat, int, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.646s]    93 | *>(avframe_rgb_), AV_PIX_FMT_RGB24, image_width, image_height[01;35m[K)[m[K;
+[2.647s]       |                                                              [01;35m[K^[m[K
+[2.647s] 
+[2.647s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.647s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.647s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5483:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.647s]  5483 | int [01;36m[Kavpicture_alloc[m[K(AVPicture *picture, enum AVPixelFormat pix_fmt, int width, int height);
+[2.647s]       |     [01;36m[K^~~~~~~~~~~~~~~[m[K
+[2.648s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:93:93:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_alloc(AVPicture*, AVPixelFormat, int, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.648s]    93 | *>(avframe_rgb_), AV_PIX_FMT_RGB24, image_width, image_height[01;35m[K)[m[K;
+[2.648s]       |                                                              [01;35m[K^[m[K
+[2.648s] 
+[2.648s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.649s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.649s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5483:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.649s]  5483 | int [01;36m[Kavpicture_alloc[m[K(AVPicture *picture, enum AVPixelFormat pix_fmt, int width, int height);
+[2.649s]       |     [01;36m[K^~~~~~~~~~~~~~~[m[K
+[2.649s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:108:90:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_get_size(AVPixelFormat, int, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.649s]   108 | icture_get_size(AV_PIX_FMT_YUV422P, image_width, image_height[01;35m[K)[m[K;
+[2.649s]       |                                                              [01;35m[K^[m[K
+[2.649s] 
+[2.649s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.649s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.649s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5510:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.649s]  5510 | int [01;36m[Kavpicture_get_size[m[K(enum AVPixelFormat pix_fmt, int width, int height);
+[2.650s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.650s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:108:90:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_get_size(AVPixelFormat, int, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.650s]   108 | icture_get_size(AV_PIX_FMT_YUV422P, image_width, image_height[01;35m[K)[m[K;
+[2.650s]       |                                                              [01;35m[K^[m[K
+[2.650s] 
+[2.650s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.650s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.650s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5510:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.650s]  5510 | int [01;36m[Kavpicture_get_size[m[K(enum AVPixelFormat pix_fmt, int width, int height);
+[2.650s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.650s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:109:85:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_get_size(AVPixelFormat, int, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.650s]   109 | vpicture_get_size(AV_PIX_FMT_RGB24, image_width, image_height[01;35m[K)[m[K;
+[2.650s]       |                                                              [01;35m[K^[m[K
+[2.650s] 
+[2.650s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.651s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.651s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5510:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.651s]  5510 | int [01;36m[Kavpicture_get_size[m[K(enum AVPixelFormat pix_fmt, int width, int height);
+[2.651s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.651s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:109:85:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_get_size(AVPixelFormat, int, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.651s]   109 | vpicture_get_size(AV_PIX_FMT_RGB24, image_width, image_height[01;35m[K)[m[K;
+[2.651s]       |                                                              [01;35m[K^[m[K
+[2.651s] 
+[2.651s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.651s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.651s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5510:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.651s]  5510 | int [01;36m[Kavpicture_get_size[m[K(enum AVPixelFormat pix_fmt, int width, int height);
+[2.651s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.651s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:[m[K In member function ‘[01m[Kbool usb_cam::UsbCam::mjpeg2rgb(char*, int, char*, int)[m[K’:
+[2.651s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:142:94:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avcodec_decode_video2(AVCodecContext*, AVFrame*, int*, const AVPacket*)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.652s]   142 | ideo2(avcodec_context_, avframe_camera_, &got_picture, &avpkt[01;35m[K)[m[K;
+[2.652s]       |                                                              [01;35m[K^[m[K
+[2.652s] 
+[2.652s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.652s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.652s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:4828:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.652s]  4828 | int [01;36m[Kavcodec_decode_video2[m[K(AVCodecContext *avctx, AVFrame *picture,
+[2.652s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[2.652s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:142:94:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avcodec_decode_video2(AVCodecContext*, AVFrame*, int*, const AVPacket*)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.652s]   142 | ideo2(avcodec_context_, avframe_camera_, &got_picture, &avpkt[01;35m[K)[m[K;
+[2.652s]       |                                                              [01;35m[K^[m[K
+[2.652s] 
+[2.652s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.652s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.652s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:4828:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.653s]  4828 | int [01;36m[Kavcodec_decode_video2[m[K(AVCodecContext *avctx, AVFrame *picture,
+[2.653s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[2.653s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:161:76:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_get_size(AVPixelFormat, int, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.653s]   161 |   int pic_size = avpicture_get_size(avcodec_context_->pix_fmt, xsize, ysize[01;35m[K)[m[K;
+[2.653s]       |                                                                            [01;35m[K^[m[K
+[2.653s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.653s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.653s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5510:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.653s]  5510 | int [01;36m[Kavpicture_get_size[m[K(enum AVPixelFormat pix_fmt, int width, int height);
+[2.654s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.654s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:161:76:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_get_size(AVPixelFormat, int, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.654s]   161 |   int pic_size = avpicture_get_size(avcodec_context_->pix_fmt, xsize, ysize[01;35m[K)[m[K;
+[2.654s]       |                                                                            [01;35m[K^[m[K
+[2.654s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.654s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.654s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5510:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.654s]  5510 | int [01;36m[Kavpicture_get_size[m[K(enum AVPixelFormat pix_fmt, int width, int height);
+[2.654s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.654s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:189:70:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_layout(const AVPicture*, AVPixelFormat, int, int, unsigned char*, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.655s]   189 |     xsize, ysize, reinterpret_cast<uint8_t *>(RGB), avframe_rgb_size_[01;35m[K)[m[K;
+[2.655s]       |                                                                      [01;35m[K^[m[K
+[2.655s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.655s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.655s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5502:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.655s]  5502 | int [01;36m[Kavpicture_layout[m[K(const AVPicture *src, enum AVPixelFormat pix_fmt,
+[2.655s]       |     [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[2.655s] [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:189:70:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint avpicture_layout(const AVPicture*, AVPixelFormat, int, int, unsigned char*, int)[m[K’ is deprecated [[01;35m[K-Wdeprecated-declarations[m[K]
+[2.655s]   189 |     xsize, ysize, reinterpret_cast<uint8_t *>(RGB), avframe_rgb_size_[01;35m[K)[m[K;
+[2.655s]       |                                                                      [01;35m[K^[m[K
+[2.655s] In file included from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/include/usb_cam/usb_cam.hpp:39[m[K,
+[2.655s]                  from [01m[K/home/smz/桌面/robot/R550ForX3-src(foxy)20231218/usb_cam-ros2/src/usb_cam.cpp:31[m[K:
+[2.655s] [01m[K/usr/include/x86_64-linux-gnu/libavcodec/avcodec.h:5502:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.655s]  5502 | int [01;36m[Kavpicture_layout[m[K(const AVPicture *src, enum AVPixelFormat pix_fmt,
+[2.656s]       |     [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[3.345s] [ 50%] [32m[1mLinking CXX executable usb_cam_node_exe[0m
+[3.368s] [ 66%] [32m[1mLinking CXX shared library libusb_cam.so[0m
+[3.547s] [ 66%] Built target usb_cam_node_exe
+[3.566s] [ 66%] Built target usb_cam
+[3.583s] [35m[1mScanning dependencies of target usb_cam_node[0m
+[3.660s] [ 83%] [32mBuilding CXX object CMakeFiles/usb_cam_node.dir/src/usb_cam_node.cpp.o[0m
+[6.607s] [100%] [32m[1mLinking CXX shared library libusb_cam_node.so[0m
+[6.909s] [100%] Built target usb_cam_node

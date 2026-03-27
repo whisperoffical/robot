@@ -1,0 +1,9 @@
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/install/strip.dir
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/install/local.dir
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/edit_cache.dir
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/test.dir
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/install.dir
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/list_install_components.dir
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/rebuild_cache.dir
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/embodied_robot_simulation_uninstall.dir
+/home/smz/桌面/robot/build/embodied_robot_simulation/CMakeFiles/uninstall.dir

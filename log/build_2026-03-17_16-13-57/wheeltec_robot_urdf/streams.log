@@ -1,0 +1,106 @@
+[0.019s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_urdf': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_urdf -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_robot_urdf
+[0.037s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.067s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.067s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.275s] -- Found urdf: 2.4.0 (/opt/ros/foxy/share/urdf/cmake)
+[0.388s] -- Configuring done
+[0.391s] -- Generating done
+[0.393s] -- Build files have been written to: /home/smz/桌面/robot/build/wheeltec_robot_urdf
+[0.399s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_urdf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/wheeltec_robot_urdf -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/wheeltec_robot_urdf
+[0.404s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_urdf': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_robot_urdf -- -j16 -l16
+[0.468s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_urdf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/smz/桌面/robot/build/wheeltec_robot_urdf -- -j16 -l16
+[0.490s] Invoking command in '/home/smz/桌面/robot/build/wheeltec_robot_urdf': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_robot_urdf
+[0.503s] -- Install configuration: ""
+[0.503s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes
+[0.503s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/bases
+[0.503s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/bases/burger_base.stl
+[0.509s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/bases/waffle_pi_base.stl
+[0.520s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/bases/waffle_base.stl
+[0.541s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/sensors
+[0.542s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/sensors/astra.jpg
+[0.542s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/sensors/lds.stl
+[0.543s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/sensors/astra.dae
+[0.555s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/sensors/r200.dae
+[0.555s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/sensors/r200.jpg
+[0.556s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/wheels
+[0.556s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/wheels/left_tire.stl
+[0.557s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/wheels/right_tire.stl
+[0.559s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes
+[0.559s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j1_link.STL
+[0.559s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j4_link.STL
+[0.560s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j5_6_link.STL
+[0.561s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/arm_base_link.STL
+[0.561s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/rb_wheel_link.STL
+[0.563s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j5_4_link.STL
+[0.563s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/rf_wheel_link.STL
+[0.565s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j5_5_link.STL
+[0.565s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j5_2_link.STL
+[0.565s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/display_link.STL
+[0.566s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/controller_link.STL
+[0.574s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j5_1_link.STL
+[0.574s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j3_link.STL
+[0.575s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j2_link.STL
+[0.575s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/lb_wheel_link.STL
+[0.577s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/camera_link.STL
+[0.579s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/lf_wheel_link.STL
+[0.581s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/laser.STL
+[0.581s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/j5_3_link.STL
+[0.582s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/meshes/mini_mec_moveit_six_meshes/base_link.STL
+[0.590s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/rviz
+[0.591s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/rviz/model.rviz
+[0.591s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf
+[0.591s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/flagship_mec_bs_robot.urdf
+[0.592s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/flagship_mec_dl_robot.urdf
+[0.592s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/turtlebot3_waffle_pi.urdf
+[0.593s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/top_4wd_dl_robot.urdf
+[0.593s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/top_mec_dl_robot.urdf
+[0.593s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/flagship_four_wheel_diff_bs_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_mec_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/top_akm_bs_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/senior_4wd_dl_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/flagship_4wd_dl_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mec_EightDrive_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/turtlebot3_waffle.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/four_wheel_diff_dl_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/flagship_four_wheel_diff_dl_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_omni_robot.urdf
+[0.594s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/top_4wd_bs_robot.urdf
+[0.595s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/top_mec_bs_robot.urdf
+[0.595s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_tank_moveit.urdf
+[0.595s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/senior_mec_robot.urdf
+[0.595s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/senior_diff_robot.urdf
+[0.595s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/four_wheel_diff_bs_robot.urdf
+[0.595s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_mec_moveit_six.urdf
+[0.595s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_diff_robot.urdf
+[0.596s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/senior_omni_robot.urdf
+[0.596s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/turtlebot3_burger.urdf
+[0.596s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/top_diff_robot.urdf
+[0.596s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/brushless_senior_diff.urdf
+[0.596s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/common_properties.urdf
+[0.597s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/senior_4wd_bs_robot.urdf
+[0.597s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/senior_akm_robot.urdf
+[0.597s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_4wd_moveit.urdf
+[0.597s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_akm_robot.urdf
+[0.597s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/top_omni_robot.urdf
+[0.598s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/top_akm_dl_robot.urdf
+[0.598s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/flagship_4wd_bs_robot.urdf
+[0.598s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/senior_mec_dl_robot.urdf
+[0.598s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_4wd_robot.urdf
+[0.598s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/mini_mec_moveit.urdf
+[0.598s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/urdf/four_wheel_diff_robot.urdf
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/ament_index/resource_index/package_run_dependencies/wheeltec_robot_urdf
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/ament_index/resource_index/parent_prefix_path/wheeltec_robot_urdf
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/environment/ament_prefix_path.sh
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/environment/ament_prefix_path.dsv
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/environment/path.sh
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/environment/path.dsv
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/local_setup.bash
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/local_setup.sh
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/local_setup.zsh
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/local_setup.dsv
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/package.dsv
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/ament_index/resource_index/packages/wheeltec_robot_urdf
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/cmake/wheeltec_robot_urdfConfig.cmake
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/cmake/wheeltec_robot_urdfConfig-version.cmake
+[0.599s] -- Installing: /home/smz/桌面/robot/install/wheeltec_robot_urdf/share/wheeltec_robot_urdf/package.xml
+[0.601s] Invoked command in '/home/smz/桌面/robot/build/wheeltec_robot_urdf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/smz/桌面/robot/build/wheeltec_robot_urdf

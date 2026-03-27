@@ -1,0 +1,8 @@
+[35m[1mScanning dependencies of target ldlidar_sl_ros2_node[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/ldlidar_sl_ros2_node.dir/src/demo.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/ldlidar_sl_ros2_node.dir/include/ldlidar_driver/cmd_interface_linux.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ldlidar_sl_ros2_node.dir/include/ldlidar_driver/transform.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/ldlidar_sl_ros2_node.dir/include/ldlidar_driver/lipkg.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/ldlidar_sl_ros2_node.dir/include/ldlidar_driver/slbf.cpp.o[0m
+[100%] [32m[1mLinking CXX executable ldlidar_sl_ros2_node[0m
+[100%] Built target ldlidar_sl_ros2_node

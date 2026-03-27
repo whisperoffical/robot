@@ -1,0 +1,21 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/launch/simulation.launch.py
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/launch/simulation.launch.py
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/models/robot.urdf
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/lib/embodied_robot_simulation/robot_controller.py
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/package_run_dependencies/embodied_robot_simulation
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/parent_prefix_path/embodied_robot_simulation
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/path.sh
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/environment/path.dsv
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.bash
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.sh
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.zsh
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/local_setup.dsv
+-- Symlinking: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/package.dsv
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/ament_index/resource_index/packages/embodied_robot_simulation
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/cmake/embodied_robot_simulationConfig.cmake
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/cmake/embodied_robot_simulationConfig-version.cmake
+-- Up-to-date symlink: /home/smz/桌面/robot/install/embodied_robot_simulation/share/embodied_robot_simulation/package.xml

@@ -1,0 +1,50 @@
+[0.162s] Invoking command in '/home/smz/桌面/robot/build/ackermann_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/smz/桌面/robot/R550ForX3-src(foxy)20231218/ackermann_msgs-ros2 -DCMAKE_INSTALL_PREFIX=/home/smz/桌面/robot/install/ackermann_msgs
+[0.322s] -- The C compiler identification is GNU 9.4.0
+[0.493s] -- The CXX compiler identification is GNU 9.4.0
+[0.496s] -- Check for working C compiler: /usr/bin/cc
+[0.644s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.646s] -- Detecting C compiler ABI info
+[0.798s] -- Detecting C compiler ABI info - done
+[0.813s] -- Detecting C compile features
+[0.813s] -- Detecting C compile features - done
+[0.817s] -- Check for working CXX compiler: /usr/bin/c++
+[0.983s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.984s] -- Detecting CXX compiler ABI info
+[1.159s] -- Detecting CXX compiler ABI info - done
+[1.173s] -- Detecting CXX compile features
+[1.173s] -- Detecting CXX compile features - done
+[1.182s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.227s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.228s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.614s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[1.620s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.630s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.832s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.878s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.991s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.048s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[2.155s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[2.412s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.412s]   list index: 1 out of range (-1, 0)
+[2.412s] Call Stack (most recent call first):
+[2.412s]   CMakeLists.txt:25 (rosidl_generate_interfaces)
+[2.413s] 
+[2.413s] 
+[2.413s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:240 (list):
+[2.413s]   list index: 1 out of range (-1, 0)
+[2.413s] Call Stack (most recent call first):
+[2.413s]   CMakeLists.txt:25 (rosidl_generate_interfaces)
+[2.413s] 
+[2.413s] 
+[2.419s] CMake Error at /opt/ros/foxy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake:67 (message):
+[2.419s]   Target dependency
+[2.419s]   '/robot/build/ackermann_msgs/rosidl_adapter/ackermann_msgs/msg/AckermannDrive.idl'
+[2.419s]   does not exist
+[2.420s] Call Stack (most recent call first):
+[2.420s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.420s]   /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.420s]   CMakeLists.txt:25 (rosidl_generate_interfaces)
+[2.420s] 
+[2.420s] 
+[2.425s] -- Configuring incomplete, errors occurred!
+[2.425s] See also "/home/smz/桌面/robot/build/ackermann_msgs/CMakeFiles/CMakeOutput.log".
